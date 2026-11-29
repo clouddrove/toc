@@ -2,7 +2,7 @@
 
 > Every addressable Terraform module and submodule CloudDrove maintains: 162 modules and 99 submodules, 261 total. Each line is a usable Terraform `source` value.
 
-Generated 2026-11-28T03:09:47Z.
+Generated 2026-11-29T03:10:44Z.
 
 ## Usage
 
