@@ -2,7 +2,7 @@
 
 > Every addressable Terraform module and submodule CloudDrove maintains: 162 modules and 99 submodules, 261 total. Each line is a usable Terraform `source` value.
 
-Generated 2026-11-29T03:10:44Z.
+Generated 2026-11-30T03:12:00Z.
 
 ## Usage
 
@@ -118,7 +118,7 @@ Terraform module creates Cloudwatch Alarm on AWS for monitoriing AWS services.
 Terraform module to create an EC2 resource on AWS with Elastic IP Addresses and Elastic Block Store.
 
 - source: `clouddrove/ec2/aws`
-- version: `2.1.0`
+- version: `2.1.1`
 - repository: https://github.com/clouddrove/terraform-aws-ec2
 
 ### clouddrove/sns/aws
@@ -185,14 +185,6 @@ Terraform module to create an Elasticsearch resource on AWS.
 - version: `1.0.2`
 - repository: https://github.com/clouddrove/terraform-aws-elasticsearch
 
-### clouddrove/keypair/aws
-
-Terraform module for generating or importing an SSH public key file into AWS.
-
-- source: `clouddrove/keypair/aws`
-- version: `1.3.4`
-- repository: https://github.com/clouddrove/terraform-aws-keypair
-
 ### clouddrove/secrets-manager/aws
 
 Terraform module to create Secret Manager resource on AWS for manage our secret variables.
@@ -200,6 +192,14 @@ Terraform module to create Secret Manager resource on AWS for manage our secret 
 - source: `clouddrove/secrets-manager/aws`
 - version: `2.0.1`
 - repository: https://github.com/clouddrove/terraform-aws-secrets-manager
+
+### clouddrove/keypair/aws
+
+Terraform module for generating or importing an SSH public key file into AWS.
+
+- source: `clouddrove/keypair/aws`
+- version: `1.3.4`
+- repository: https://github.com/clouddrove/terraform-aws-keypair
 
 ### clouddrove/cognito/aws
 
