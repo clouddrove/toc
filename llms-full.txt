@@ -2,7 +2,7 @@
 
 > Every addressable Terraform module and submodule CloudDrove maintains: 162 modules and 99 submodules, 261 total. Each line is a usable Terraform `source` value.
 
-Generated 2026-12-01T03:14:44Z.
+Generated 2026-12-01T15:59:47Z.
 
 ## Usage
 
@@ -161,14 +161,6 @@ Terraform module will be created Autoscaling, Workers, EKS.
 - version: `1.4.8`
 - repository: https://github.com/clouddrove/terraform-aws-eks
 
-### clouddrove/cloudwatch-event-rule/aws
-
-Terraform module to create cloudwatch event rule on AWS.
-
-- source: `clouddrove/cloudwatch-event-rule/aws`
-- version: `1.0.3`
-- repository: https://github.com/clouddrove/terraform-aws-cloudwatch-event-rule
-
 ### clouddrove/route53/aws
 
 Terraform module to create Route53 resource on AWS for zone and record set.
@@ -176,6 +168,14 @@ Terraform module to create Route53 resource on AWS for zone and record set.
 - source: `clouddrove/route53/aws`
 - version: `1.0.4`
 - repository: https://github.com/clouddrove/terraform-aws-route53
+
+### clouddrove/cloudwatch-event-rule/aws
+
+Terraform module to create cloudwatch event rule on AWS.
+
+- source: `clouddrove/cloudwatch-event-rule/aws`
+- version: `1.0.3`
+- repository: https://github.com/clouddrove/terraform-aws-cloudwatch-event-rule
 
 ### clouddrove/elasticsearch/aws
 
@@ -833,14 +833,6 @@ This Terraform module creates Azure Application Gateway resources. Application G
 - version: `3.1.1`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-application-gateway
 
-### terraform-az-modules/dns/azurerm
-
-Terraform module to create dns resource on AZURE. Azure DNS is a domain name system. it allows to host your DNS domains and manage DNS records within the Azure cloud environment.
-
-- source: `terraform-az-modules/dns/azurerm`
-- version: `1.0.1`
-- repository: https://github.com/terraform-az-modules/terraform-azurerm-dns
-
 ### terraform-az-modules/vpn/azurerm
 
 This terraform module is designed to create Azure VPN resources. Azure VPN Gateway is a service that uses a specific type of virtual network gateway to send encrypted traffic between an Azure virtual network and on-premises locations over the public Internet. You can also use VPN Gateway to send encrypted traffic between Azure virtual networks .
@@ -848,6 +840,14 @@ This terraform module is designed to create Azure VPN resources. Azure VPN Gatew
 - source: `terraform-az-modules/vpn/azurerm`
 - version: `2.0.0`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-vpn
+
+### terraform-az-modules/dns/azurerm
+
+Terraform module to create dns resource on AZURE. Azure DNS is a domain name system. it allows to host your DNS domains and manage DNS records within the Azure cloud environment.
+
+- source: `terraform-az-modules/dns/azurerm`
+- version: `1.0.1`
+- repository: https://github.com/terraform-az-modules/terraform-azurerm-dns
 
 ### terraform-az-modules/redis-cache/azurerm
 
@@ -902,7 +902,7 @@ This terraform module is designed to create Azure Service Bus resources. Azure S
 This terraform module is designed to create Azure network load balancer resources.  Azure Load Balancer is a high-performance, low-latency Layer 4 (TCP/UDP) traffic management service that distributes incoming traffic across backend VM instances to ensure high availability and scalability.
 
 - source: `terraform-az-modules/load-balancer/azurerm`
-- version: `4.1.0`
+- version: `4.2.0`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-load-balancer
 
 ### terraform-az-modules/mssql-db/azurerm
@@ -913,14 +913,6 @@ This terraform module is designed to create Azure mssql database resources. Azur
 - version: `2.1.0`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-mssql-db
 
-### terraform-az-modules/data-factory/azurerm
-
-This Terraform module is used to create Azure data factory on AZURE.  Azure Data Factory (ADF) is a fully managed, serverless cloud ETL and data integration service used to create, schedule, and orchestrate complex data workflows.
-
-- source: `terraform-az-modules/data-factory/azurerm`
-- version: `3.1.0`
-- repository: https://github.com/terraform-az-modules/terraform-azurerm-data-factory
-
 ### terraform-az-modules/managed-devops-pool/azurerm
 
 This Terraform module is used to create Azure Devops Managed devops pool on AZURE.  Azure Managed DevOps Pools is a fully managed cloud service that hosts virtual machines (VMs) or containers to power CI/CD pipeline agents for platforms like Azure DevOps.
@@ -928,6 +920,14 @@ This Terraform module is used to create Azure Devops Managed devops pool on AZUR
 - source: `terraform-az-modules/managed-devops-pool/azurerm`
 - version: `1.0.1`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-managed-devops-pool
+
+### terraform-az-modules/data-factory/azurerm
+
+This Terraform module is used to create Azure data factory on AZURE.  Azure Data Factory (ADF) is a fully managed, serverless cloud ETL and data integration service used to create, schedule, and orchestrate complex data workflows.
+
+- source: `terraform-az-modules/data-factory/azurerm`
+- version: `3.1.0`
+- repository: https://github.com/terraform-az-modules/terraform-azurerm-data-factory
 
 ### terraform-az-modules/app-service/azurerm
 
@@ -961,6 +961,14 @@ This terraform module is designed to create Azure Databricks resources. Azure Da
 - version: `1.0.5`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-databricks
 
+### terraform-az-modules/flexible-mysql/azurerm
+
+Terraform module to create flexible-MySQL resource on AZURE. Azure offers a managed MySQL database service called Azure Database for MySQL, which provides a flexible and scalable solution for hosting MySQL-based applications in the cloud.
+
+- source: `terraform-az-modules/flexible-mysql/azurerm`
+- version: `1.0.1`
+- repository: https://github.com/terraform-az-modules/terraform-azurerm-flexible-mysql
+
 ### terraform-az-modules/sql-managed-instance/azurerm
 
 Terraform module to create Sql managed instance resources . Azure SQL Managed Instance is a Platform-as-a-Service (PaaS) offering that provides near 100% compatibility with the SQL Server Enterprise Edition, designed for easy "lift-and-shift" migration of on-premises SQL Server apps to the cloud with minimal changes.
@@ -976,14 +984,6 @@ Resource to create  Azure vmss agent for Azure devops . A "Terraform VMSS agent"
 - source: `terraform-az-modules/vmss-agent/azurerm`
 - version: `1.1.0`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-vmss-agent
-
-### terraform-az-modules/flexible-mysql/azurerm
-
-Terraform module to create flexible-MySQL resource on AZURE. Azure offers a managed MySQL database service called Azure Database for MySQL, which provides a flexible and scalable solution for hosting MySQL-based applications in the cloud.
-
-- source: `terraform-az-modules/flexible-mysql/azurerm`
-- version: `1.0.1`
-- repository: https://github.com/terraform-az-modules/terraform-azurerm-flexible-mysql
 
 ### terraform-az-modules/eventhub/azurerm
 
@@ -1306,18 +1306,6 @@ Terraform module for Hetzner DNS zones and records
   - `terraform-hc-modules/dns/hcloud//modules/rrset`
   - `terraform-hc-modules/dns/hcloud//modules/zone`
 
-### terraform-hc-modules/ip/hcloud
-
-Terraform module for Hetzner Cloud IP management (Primary IP, Floating IP, rDNS)
-
-- source: `terraform-hc-modules/ip/hcloud`
-- version: `0.5.0`
-- repository: https://github.com/terraform-hc-modules/terraform-hcloud-ip
-- submodules:
-  - `terraform-hc-modules/ip/hcloud//modules/floating-ip`
-  - `terraform-hc-modules/ip/hcloud//modules/primary-ip`
-  - `terraform-hc-modules/ip/hcloud//modules/rdns`
-
 ### terraform-hc-modules/storage-box/hcloud
 
 Terraform module for Hetzner Storage Box
@@ -1329,6 +1317,18 @@ Terraform module for Hetzner Storage Box
   - `terraform-hc-modules/storage-box/hcloud//modules/snapshot`
   - `terraform-hc-modules/storage-box/hcloud//modules/storage-box`
   - `terraform-hc-modules/storage-box/hcloud//modules/subaccount`
+
+### terraform-hc-modules/ip/hcloud
+
+Terraform module for Hetzner Cloud IP management (Primary IP, Floating IP, rDNS)
+
+- source: `terraform-hc-modules/ip/hcloud`
+- version: `0.5.0`
+- repository: https://github.com/terraform-hc-modules/terraform-hcloud-ip
+- submodules:
+  - `terraform-hc-modules/ip/hcloud//modules/floating-ip`
+  - `terraform-hc-modules/ip/hcloud//modules/primary-ip`
+  - `terraform-hc-modules/ip/hcloud//modules/rdns`
 
 ### terraform-hc-modules/object-storage/hcloud
 
