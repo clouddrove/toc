@@ -2,7 +2,7 @@
 
 > Every addressable Terraform module and submodule CloudDrove maintains: 162 modules and 99 submodules, 261 total. Each line is a usable Terraform `source` value.
 
-Generated 2026-12-01T15:59:47Z.
+Generated 2026-12-02T03:13:23Z.
 
 ## Usage
 
@@ -118,7 +118,7 @@ Terraform module creates Cloudwatch Alarm on AWS for monitoriing AWS services.
 Terraform module to create an EC2 resource on AWS with Elastic IP Addresses and Elastic Block Store.
 
 - source: `clouddrove/ec2/aws`
-- version: `2.1.1`
+- version: `2.1.0`
 - repository: https://github.com/clouddrove/terraform-aws-ec2
 
 ### clouddrove/sns/aws
@@ -161,14 +161,6 @@ Terraform module will be created Autoscaling, Workers, EKS.
 - version: `1.4.8`
 - repository: https://github.com/clouddrove/terraform-aws-eks
 
-### clouddrove/route53/aws
-
-Terraform module to create Route53 resource on AWS for zone and record set.
-
-- source: `clouddrove/route53/aws`
-- version: `1.0.4`
-- repository: https://github.com/clouddrove/terraform-aws-route53
-
 ### clouddrove/cloudwatch-event-rule/aws
 
 Terraform module to create cloudwatch event rule on AWS.
@@ -176,6 +168,14 @@ Terraform module to create cloudwatch event rule on AWS.
 - source: `clouddrove/cloudwatch-event-rule/aws`
 - version: `1.0.3`
 - repository: https://github.com/clouddrove/terraform-aws-cloudwatch-event-rule
+
+### clouddrove/route53/aws
+
+Terraform module to create Route53 resource on AWS for zone and record set.
+
+- source: `clouddrove/route53/aws`
+- version: `1.0.4`
+- repository: https://github.com/clouddrove/terraform-aws-route53
 
 ### clouddrove/elasticsearch/aws
 
@@ -889,14 +889,6 @@ This Terraform module is used to create azure sentinel resource on AZURE.  Micro
 - version: `3.0.1`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-sentinel
 
-### terraform-az-modules/service-bus/azurerm
-
-This terraform module is designed to create Azure Service Bus resources. Azure Service Bus is a fully managed enterprise message broker with message queues and publish-subscribe topics (in a namespace).
-
-- source: `terraform-az-modules/service-bus/azurerm`
-- version: `2.0.0`
-- repository: https://github.com/terraform-az-modules/terraform-azurerm-service-bus
-
 ### terraform-az-modules/load-balancer/azurerm
 
 This terraform module is designed to create Azure network load balancer resources.  Azure Load Balancer is a high-performance, low-latency Layer 4 (TCP/UDP) traffic management service that distributes incoming traffic across backend VM instances to ensure high availability and scalability.
@@ -904,6 +896,14 @@ This terraform module is designed to create Azure network load balancer resource
 - source: `terraform-az-modules/load-balancer/azurerm`
 - version: `4.2.0`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-load-balancer
+
+### terraform-az-modules/service-bus/azurerm
+
+This terraform module is designed to create Azure Service Bus resources. Azure Service Bus is a fully managed enterprise message broker with message queues and publish-subscribe topics (in a namespace).
+
+- source: `terraform-az-modules/service-bus/azurerm`
+- version: `2.0.0`
+- repository: https://github.com/terraform-az-modules/terraform-azurerm-service-bus
 
 ### terraform-az-modules/mssql-db/azurerm
 
@@ -953,14 +953,6 @@ Terraform module for static-web-app
 - version: `1.0.0`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-static-web-app
 
-### terraform-az-modules/databricks/azurerm
-
-This terraform module is designed to create Azure Databricks resources. Azure Databricks is a fully managed first-party service that enables an open data lakehouse in Azure.
-
-- source: `terraform-az-modules/databricks/azurerm`
-- version: `1.0.5`
-- repository: https://github.com/terraform-az-modules/terraform-azurerm-databricks
-
 ### terraform-az-modules/flexible-mysql/azurerm
 
 Terraform module to create flexible-MySQL resource on AZURE. Azure offers a managed MySQL database service called Azure Database for MySQL, which provides a flexible and scalable solution for hosting MySQL-based applications in the cloud.
@@ -968,6 +960,14 @@ Terraform module to create flexible-MySQL resource on AZURE. Azure offers a mana
 - source: `terraform-az-modules/flexible-mysql/azurerm`
 - version: `1.0.1`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-flexible-mysql
+
+### terraform-az-modules/databricks/azurerm
+
+This terraform module is designed to create Azure Databricks resources. Azure Databricks is a fully managed first-party service that enables an open data lakehouse in Azure.
+
+- source: `terraform-az-modules/databricks/azurerm`
+- version: `1.0.5`
+- repository: https://github.com/terraform-az-modules/terraform-azurerm-databricks
 
 ### terraform-az-modules/sql-managed-instance/azurerm
 
