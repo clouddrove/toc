@@ -2,7 +2,7 @@
 
 > Every addressable Terraform module and submodule CloudDrove maintains: 162 modules and 99 submodules, 261 total. Each line is a usable Terraform `source` value.
 
-Generated 2026-12-07T03:11:32Z.
+Generated 2026-12-08T03:09:59Z.
 
 ## Usage
 
@@ -209,14 +209,6 @@ Terraform module to create an Cognito resource on AWS.
 - version: `1.0.2`
 - repository: https://github.com/clouddrove/terraform-aws-cognito
 
-### clouddrove/sftp/aws
-
-This terraform module is used to create sftp on AWS for S3.
-
-- source: `clouddrove/sftp/aws`
-- version: `1.3.4`
-- repository: https://github.com/clouddrove/terraform-aws-sftp
-
 ### clouddrove/sqs/aws
 
 Terraform module to create SQS resource on AWS for managing queue.
@@ -224,6 +216,14 @@ Terraform module to create SQS resource on AWS for managing queue.
 - source: `clouddrove/sqs/aws`
 - version: `1.3.1`
 - repository: https://github.com/clouddrove/terraform-aws-sqs
+
+### clouddrove/sftp/aws
+
+This terraform module is used to create sftp on AWS for S3.
+
+- source: `clouddrove/sftp/aws`
+- version: `1.3.4`
+- repository: https://github.com/clouddrove/terraform-aws-sftp
 
 ### clouddrove/waf/aws
 
@@ -257,14 +257,6 @@ This terraform module is used for create AWS Client VPN service to manage intern
 - version: `1.0.10`
 - repository: https://github.com/clouddrove/terraform-aws-client-vpn
 
-### clouddrove/cloudtrail/aws
-
-Terraform module to provision an AWS CloudTrail and an encrypted S3 bucket with versioning to store CloudTrail logs
-
-- source: `clouddrove/cloudtrail/aws`
-- version: `1.4.4`
-- repository: https://github.com/clouddrove/terraform-aws-cloudtrail
-
 ### clouddrove/dynamodb/aws
 
 This terraform module is used for create dynamodb resources in AWS.
@@ -272,6 +264,14 @@ This terraform module is used for create dynamodb resources in AWS.
 - source: `clouddrove/dynamodb/aws`
 - version: `1.1.0`
 - repository: https://github.com/clouddrove/terraform-aws-dynamodb
+
+### clouddrove/cloudtrail/aws
+
+Terraform module to provision an AWS CloudTrail and an encrypted S3 bucket with versioning to store CloudTrail logs
+
+- source: `clouddrove/cloudtrail/aws`
+- version: `1.4.4`
+- repository: https://github.com/clouddrove/terraform-aws-cloudtrail
 
 ### clouddrove/aurora/aws
 
@@ -315,14 +315,6 @@ Terraform module for installing and managing Helm-based Kubernetes add-ons on Am
 - submodules:
   - `clouddrove/eks-addons/aws//modules/irsa`
 
-### clouddrove/efs/aws
-
-Terraform module to create or deploy EFS on AWS.
-
-- source: `clouddrove/efs/aws`
-- version: `2.0.1`
-- repository: https://github.com/clouddrove/terraform-aws-efs
-
 ### clouddrove/security-hub/aws
 
 This terraform module creates set of Security hub. AWS Security Hub is a comprehensive security service that helps you centralize and automate security findings across your AWS accounts
@@ -330,6 +322,14 @@ This terraform module creates set of Security hub. AWS Security Hub is a compreh
 - source: `clouddrove/security-hub/aws`
 - version: `1.0.3`
 - repository: https://github.com/clouddrove/terraform-aws-security-hub
+
+### clouddrove/efs/aws
+
+Terraform module to create or deploy EFS on AWS.
+
+- source: `clouddrove/efs/aws`
+- version: `2.0.1`
+- repository: https://github.com/clouddrove/terraform-aws-efs
 
 ### clouddrove/ec2-autoscaling/aws
 
@@ -347,14 +347,6 @@ Terraform module to create Transit gateway resource on AWS.
 - version: `2.0.1`
 - repository: https://github.com/clouddrove/terraform-aws-transit-gateway
 
-### clouddrove/multi-account-peering/aws
-
-Terraform module to connect two VPC’s from different AWS account.
-
-- source: `clouddrove/multi-account-peering/aws`
-- version: `1.1.1`
-- repository: https://github.com/clouddrove/terraform-aws-multi-account-peering
-
 ### clouddrove/cloudwatch-dashboard/aws
 
 This Terraform module creates Cloudwatch Alarm on AWS for monitoring AWS services.
@@ -362,6 +354,14 @@ This Terraform module creates Cloudwatch Alarm on AWS for monitoring AWS service
 - source: `clouddrove/cloudwatch-dashboard/aws`
 - version: `1.0.1`
 - repository: https://github.com/clouddrove/terraform-aws-cloudwatch-dashboard
+
+### clouddrove/multi-account-peering/aws
+
+Terraform module to connect two VPC’s from different AWS account.
+
+- source: `clouddrove/multi-account-peering/aws`
+- version: `1.1.1`
+- repository: https://github.com/clouddrove/terraform-aws-multi-account-peering
 
 ### clouddrove/vpn/aws
 
@@ -515,6 +515,14 @@ CloudWatch Synthetic Canaries are scripts that monitor your endpoints and APIs f
 - version: `1.3.2`
 - repository: https://github.com/clouddrove/terraform-aws-cloudwatch-synthetics
 
+### clouddrove/bastion/aws
+
+Terraform module for an SSM-only AWS bastion: no SSH key, no public IP, no inbound rules. Composed from published CloudDrove modules.
+
+- source: `clouddrove/bastion/aws`
+- version: `1.0.1`
+- repository: https://github.com/clouddrove/terraform-aws-bastion
+
 ### clouddrove/athena/aws
 
 This module provides an easy way to set up Athena queries, The module can set up Athena database and table from an input S3 bucket and create-table SQL script.
@@ -538,14 +546,6 @@ Terraform module to create workspace resources on AWS for manage betterly.
 - source: `clouddrove/workspace/aws`
 - version: `1.0.2`
 - repository: https://github.com/clouddrove/terraform-aws-workspace
-
-### clouddrove/bastion/aws
-
-Terraform module for an SSM-only AWS bastion: no SSH key, no public IP, no inbound rules. Composed from published CloudDrove modules.
-
-- source: `clouddrove/bastion/aws`
-- version: `1.0.1`
-- repository: https://github.com/clouddrove/terraform-aws-bastion
 
 ### clouddrove/lifecycle-manager/aws
 
@@ -775,14 +775,6 @@ This terraform module is designed to create Azure kubernets service  resources. 
 - version: `1.0.8`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-aks
 
-### terraform-az-modules/acr/azurerm
-
-This Terraform module is used to create Azure container regsitry on AZURE.  Azure Container Registry (ACR) is a private Docker registry service offered by Microsoft Azure.
-
-- source: `terraform-az-modules/acr/azurerm`
-- version: `4.0.1`
-- repository: https://github.com/terraform-az-modules/terraform-azurerm-acr
-
 ### terraform-az-modules/vnet-peering/azurerm
 
 This terraform module is designed to create Azure Databricks resources. Virtual network peering enables you to seamlessly connect two or more Virtual Networks in Azure. The virtual networks appear as one for connectivity purposes.
@@ -792,6 +784,14 @@ This terraform module is designed to create Azure Databricks resources. Virtual 
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-vnet-peering
 - submodules:
   - `terraform-az-modules/vnet-peering/azurerm//modules/single`
+
+### terraform-az-modules/acr/azurerm
+
+This Terraform module is used to create Azure container regsitry on AZURE.  Azure Container Registry (ACR) is a private Docker registry service offered by Microsoft Azure.
+
+- source: `terraform-az-modules/acr/azurerm`
+- version: `4.0.1`
+- repository: https://github.com/terraform-az-modules/terraform-azurerm-acr
 
 ### terraform-az-modules/flexible-postgresql/azurerm
 
@@ -953,6 +953,14 @@ Terraform module for static-web-app
 - version: `1.0.0`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-static-web-app
 
+### terraform-az-modules/databricks/azurerm
+
+This terraform module is designed to create Azure Databricks resources. Azure Databricks is a fully managed first-party service that enables an open data lakehouse in Azure.
+
+- source: `terraform-az-modules/databricks/azurerm`
+- version: `1.0.6`
+- repository: https://github.com/terraform-az-modules/terraform-azurerm-databricks
+
 ### terraform-az-modules/flexible-mysql/azurerm
 
 Terraform module to create flexible-MySQL resource on AZURE. Azure offers a managed MySQL database service called Azure Database for MySQL, which provides a flexible and scalable solution for hosting MySQL-based applications in the cloud.
@@ -961,20 +969,12 @@ Terraform module to create flexible-MySQL resource on AZURE. Azure offers a mana
 - version: `1.0.1`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-flexible-mysql
 
-### terraform-az-modules/databricks/azurerm
-
-This terraform module is designed to create Azure Databricks resources. Azure Databricks is a fully managed first-party service that enables an open data lakehouse in Azure.
-
-- source: `terraform-az-modules/databricks/azurerm`
-- version: `1.0.5`
-- repository: https://github.com/terraform-az-modules/terraform-azurerm-databricks
-
 ### terraform-az-modules/sql-managed-instance/azurerm
 
 Terraform module to create Sql managed instance resources . Azure SQL Managed Instance is a Platform-as-a-Service (PaaS) offering that provides near 100% compatibility with the SQL Server Enterprise Edition, designed for easy "lift-and-shift" migration of on-premises SQL Server apps to the cloud with minimal changes.
 
 - source: `terraform-az-modules/sql-managed-instance/azurerm`
-- version: `3.0.0`
+- version: `3.0.1`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-sql-managed-instance
 
 ### terraform-az-modules/vmss-agent/azurerm
@@ -1038,7 +1038,7 @@ Terraform module for logic-app
 Terraform module for bastion
 
 - source: `terraform-az-modules/bastion/azurerm`
-- version: `1.1.1`
+- version: `1.1.3`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-bastion
 
 ### terraform-az-modules/alerting/azurerm
