@@ -2,7 +2,7 @@
 
 > Every addressable Terraform module and submodule CloudDrove maintains: 162 modules and 99 submodules, 261 total. Each line is a usable Terraform `source` value.
 
-Generated 2026-12-09T03:12:36Z.
+Generated 2026-12-10T03:12:31Z.
 
 ## Usage
 
@@ -126,7 +126,7 @@ Terraform module is used to setup SNS service to manage notifications on applica
 Terraform module to create an EC2 resource on AWS with Elastic IP Addresses and Elastic Block Store.
 
 - source: `clouddrove/ec2/aws`
-- version: `2.1.0`
+- version: `2.1.1`
 - repository: https://github.com/clouddrove/terraform-aws-ec2
 
 ### clouddrove/acm/aws
@@ -249,14 +249,6 @@ This terraform module is used to create an IAM Role to access another AWS accoun
 - version: `0.15.1`
 - repository: https://github.com/clouddrove/terraform-aws-cross-account-role
 
-### clouddrove/dynamodb/aws
-
-This terraform module is used for create dynamodb resources in AWS.
-
-- source: `clouddrove/dynamodb/aws`
-- version: `1.1.0`
-- repository: https://github.com/clouddrove/terraform-aws-dynamodb
-
 ### clouddrove/client-vpn/aws
 
 This terraform module is used for create AWS Client VPN service to manage internal AWS resources.
@@ -264,6 +256,14 @@ This terraform module is used for create AWS Client VPN service to manage intern
 - source: `clouddrove/client-vpn/aws`
 - version: `1.0.10`
 - repository: https://github.com/clouddrove/terraform-aws-client-vpn
+
+### clouddrove/dynamodb/aws
+
+This terraform module is used for create dynamodb resources in AWS.
+
+- source: `clouddrove/dynamodb/aws`
+- version: `1.1.0`
+- repository: https://github.com/clouddrove/terraform-aws-dynamodb
 
 ### clouddrove/cloudtrail/aws
 
@@ -735,14 +735,6 @@ About This terraform module is designed to create Azure Log Analytics resources.
 - version: `2.1.1`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-log-analytics
 
-### terraform-az-modules/private-dns/azurerm
-
-A Terraform module to provision and manage Azure Private DNS Zones for supported PaaS services such as Azure Container Registry (ACR), Key Vault, MySQL Flexible Server, and others.
-
-- source: `terraform-az-modules/private-dns/azurerm`
-- version: `1.0.8`
-- repository: https://github.com/terraform-az-modules/terraform-azurerm-private-dns
-
 ### terraform-az-modules/key-vault/azurerm
 
 Terraform module to create key-vault resource on AZURE. Azure Key Vault is a cloud service provided by Microsoft Azure that allows you to securely store and manage cryptographic keys, secrets, certificates, and other sensitive information.
@@ -750,6 +742,14 @@ Terraform module to create key-vault resource on AZURE. Azure Key Vault is a clo
 - source: `terraform-az-modules/key-vault/azurerm`
 - version: `3.2.1`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-key-vault
+
+### terraform-az-modules/private-dns/azurerm
+
+A Terraform module to provision and manage Azure Private DNS Zones for supported PaaS services such as Azure Container Registry (ACR), Key Vault, MySQL Flexible Server, and others.
+
+- source: `terraform-az-modules/private-dns/azurerm`
+- version: `1.0.8`
+- repository: https://github.com/terraform-az-modules/terraform-azurerm-private-dns
 
 ### terraform-az-modules/nsg/azurerm
 
@@ -953,14 +953,6 @@ Terraform module for static-web-app
 - version: `1.0.0`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-static-web-app
 
-### terraform-az-modules/flexible-mysql/azurerm
-
-Terraform module to create flexible-MySQL resource on AZURE. Azure offers a managed MySQL database service called Azure Database for MySQL, which provides a flexible and scalable solution for hosting MySQL-based applications in the cloud.
-
-- source: `terraform-az-modules/flexible-mysql/azurerm`
-- version: `1.0.1`
-- repository: https://github.com/terraform-az-modules/terraform-azurerm-flexible-mysql
-
 ### terraform-az-modules/databricks/azurerm
 
 This terraform module is designed to create Azure Databricks resources. Azure Databricks is a fully managed first-party service that enables an open data lakehouse in Azure.
@@ -968,6 +960,14 @@ This terraform module is designed to create Azure Databricks resources. Azure Da
 - source: `terraform-az-modules/databricks/azurerm`
 - version: `1.0.6`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-databricks
+
+### terraform-az-modules/flexible-mysql/azurerm
+
+Terraform module to create flexible-MySQL resource on AZURE. Azure offers a managed MySQL database service called Azure Database for MySQL, which provides a flexible and scalable solution for hosting MySQL-based applications in the cloud.
+
+- source: `terraform-az-modules/flexible-mysql/azurerm`
+- version: `1.0.1`
+- repository: https://github.com/terraform-az-modules/terraform-azurerm-flexible-mysql
 
 ### terraform-az-modules/sql-managed-instance/azurerm
 
@@ -985,14 +985,6 @@ Resource to create  Azure vmss agent for Azure devops . A "Terraform VMSS agent"
 - version: `1.1.0`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-vmss-agent
 
-### terraform-az-modules/eventhub/azurerm
-
-This Terraform module is used to create Azure eventhub  resource on AZURE. Azure Event Hubs is a fully managed, high-throughput real-time data ingestion and streaming platform designed for big data, capable of receiving millions of events per second with low latency.
-
-- source: `terraform-az-modules/eventhub/azurerm`
-- version: `3.1.0`
-- repository: https://github.com/terraform-az-modules/terraform-azurerm-eventhub
-
 ### terraform-az-modules/virtual-wan/azurerm
 
 Terraform module to create and manage Azure Virtual WAN, hubs, gateways, VPN sites and hub connections.
@@ -1000,6 +992,14 @@ Terraform module to create and manage Azure Virtual WAN, hubs, gateways, VPN sit
 - source: `terraform-az-modules/virtual-wan/azurerm`
 - version: `1.0.1`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-virtual-wan
+
+### terraform-az-modules/eventhub/azurerm
+
+This Terraform module is used to create Azure eventhub  resource on AZURE. Azure Event Hubs is a fully managed, high-throughput real-time data ingestion and streaming platform designed for big data, capable of receiving millions of events per second with low latency.
+
+- source: `terraform-az-modules/eventhub/azurerm`
+- version: `3.1.0`
+- repository: https://github.com/terraform-az-modules/terraform-azurerm-eventhub
 
 ### terraform-az-modules/firewall/azurerm
 
