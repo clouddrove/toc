@@ -2,7 +2,7 @@
 
 > Every addressable Terraform module and submodule CloudDrove maintains: 162 modules and 99 submodules, 261 total. Each line is a usable Terraform `source` value.
 
-Generated 2026-12-10T03:12:31Z.
+Generated 2026-12-11T03:12:59Z.
 
 ## Usage
 
@@ -126,7 +126,7 @@ Terraform module is used to setup SNS service to manage notifications on applica
 Terraform module to create an EC2 resource on AWS with Elastic IP Addresses and Elastic Block Store.
 
 - source: `clouddrove/ec2/aws`
-- version: `2.1.1`
+- version: `2.1.0`
 - repository: https://github.com/clouddrove/terraform-aws-ec2
 
 ### clouddrove/acm/aws
@@ -363,14 +363,6 @@ Terraform module to connect two VPC’s from different AWS account.
 - version: `1.1.1`
 - repository: https://github.com/clouddrove/terraform-aws-multi-account-peering
 
-### clouddrove/vpn/aws
-
-Terraform module is used to create VPN resource on AWS for network connectivity.
-
-- source: `clouddrove/vpn/aws`
-- version: `2.0.1`
-- repository: https://github.com/clouddrove/terraform-aws-vpn
-
 ### clouddrove/eventbridge/aws
 
 Terraform module to create an Eventbridge resource on AWS.
@@ -378,6 +370,14 @@ Terraform module to create an Eventbridge resource on AWS.
 - source: `clouddrove/eventbridge/aws`
 - version: `1.0.2`
 - repository: https://github.com/clouddrove/terraform-aws-eventbridge
+
+### clouddrove/vpn/aws
+
+Terraform module is used to create VPN resource on AWS for network connectivity.
+
+- source: `clouddrove/vpn/aws`
+- version: `2.0.1`
+- repository: https://github.com/clouddrove/terraform-aws-vpn
 
 ### clouddrove/lightsail/aws
 
@@ -849,14 +849,6 @@ Terraform module to create dns resource on AZURE. Azure DNS is a domain name sys
 - version: `1.0.1`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-dns
 
-### terraform-az-modules/redis-cache/azurerm
-
-This Terraform module is used to create Azure Redis cache resource on AZURE.  Azure Cache for Redis is a fully managed, in-memory data store based on the Redis open-source software.
-
-- source: `terraform-az-modules/redis-cache/azurerm`
-- version: `2.1.0`
-- repository: https://github.com/terraform-az-modules/terraform-azurerm-redis-cache
-
 ### terraform-az-modules/communication-service/azurerm
 
 About Terraform module to create data factory resource on AZURE. Azure Data Factory is a cloud-based data integration service provided by Microsoft Azure.
@@ -864,6 +856,14 @@ About Terraform module to create data factory resource on AZURE. Azure Data Fact
 - source: `terraform-az-modules/communication-service/azurerm`
 - version: `2.0.1`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-communication-service
+
+### terraform-az-modules/redis-cache/azurerm
+
+This Terraform module is used to create Azure Redis cache resource on AZURE.  Azure Cache for Redis is a fully managed, in-memory data store based on the Redis open-source software.
+
+- source: `terraform-az-modules/redis-cache/azurerm`
+- version: `2.1.0`
+- repository: https://github.com/terraform-az-modules/terraform-azurerm-redis-cache
 
 ### terraform-az-modules/waf/azurerm
 
@@ -953,14 +953,6 @@ Terraform module for static-web-app
 - version: `1.0.0`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-static-web-app
 
-### terraform-az-modules/databricks/azurerm
-
-This terraform module is designed to create Azure Databricks resources. Azure Databricks is a fully managed first-party service that enables an open data lakehouse in Azure.
-
-- source: `terraform-az-modules/databricks/azurerm`
-- version: `1.0.6`
-- repository: https://github.com/terraform-az-modules/terraform-azurerm-databricks
-
 ### terraform-az-modules/flexible-mysql/azurerm
 
 Terraform module to create flexible-MySQL resource on AZURE. Azure offers a managed MySQL database service called Azure Database for MySQL, which provides a flexible and scalable solution for hosting MySQL-based applications in the cloud.
@@ -969,13 +961,13 @@ Terraform module to create flexible-MySQL resource on AZURE. Azure offers a mana
 - version: `1.0.1`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-flexible-mysql
 
-### terraform-az-modules/sql-managed-instance/azurerm
+### terraform-az-modules/databricks/azurerm
 
-Terraform module to create Sql managed instance resources . Azure SQL Managed Instance is a Platform-as-a-Service (PaaS) offering that provides near 100% compatibility with the SQL Server Enterprise Edition, designed for easy "lift-and-shift" migration of on-premises SQL Server apps to the cloud with minimal changes.
+This terraform module is designed to create Azure Databricks resources. Azure Databricks is a fully managed first-party service that enables an open data lakehouse in Azure.
 
-- source: `terraform-az-modules/sql-managed-instance/azurerm`
-- version: `3.0.1`
-- repository: https://github.com/terraform-az-modules/terraform-azurerm-sql-managed-instance
+- source: `terraform-az-modules/databricks/azurerm`
+- version: `1.0.6`
+- repository: https://github.com/terraform-az-modules/terraform-azurerm-databricks
 
 ### terraform-az-modules/vmss-agent/azurerm
 
@@ -984,6 +976,14 @@ Resource to create  Azure vmss agent for Azure devops . A "Terraform VMSS agent"
 - source: `terraform-az-modules/vmss-agent/azurerm`
 - version: `1.1.0`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-vmss-agent
+
+### terraform-az-modules/sql-managed-instance/azurerm
+
+Terraform module to create Sql managed instance resources . Azure SQL Managed Instance is a Platform-as-a-Service (PaaS) offering that provides near 100% compatibility with the SQL Server Enterprise Edition, designed for easy "lift-and-shift" migration of on-premises SQL Server apps to the cloud with minimal changes.
+
+- source: `terraform-az-modules/sql-managed-instance/azurerm`
+- version: `3.0.1`
+- repository: https://github.com/terraform-az-modules/terraform-azurerm-sql-managed-instance
 
 ### terraform-az-modules/virtual-wan/azurerm
 
@@ -1242,7 +1242,7 @@ Terraform module for DigitalOcean NFS shares with attachment and snapshot suppor
 Terraform module to create digital ocean component.
 
 - source: `git::https://github.com/terraform-do-modules/terraform-digitalocean-components.git` (not yet on the Terraform Registry)
-- version: `v1.0.5`
+- version: `v1.0.6`
 - repository: https://github.com/terraform-do-modules/terraform-digitalocean-components
 
 ## Hetzner Cloud (terraform-hc-modules)
