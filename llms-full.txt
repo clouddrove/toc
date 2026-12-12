@@ -2,7 +2,7 @@
 
 > Every addressable Terraform module and submodule CloudDrove maintains: 162 modules and 99 submodules, 261 total. Each line is a usable Terraform `source` value.
 
-Generated 2026-12-11T03:12:59Z.
+Generated 2026-12-12T03:11:57Z.
 
 ## Usage
 
@@ -249,14 +249,6 @@ This terraform module is used to create an IAM Role to access another AWS accoun
 - version: `0.15.1`
 - repository: https://github.com/clouddrove/terraform-aws-cross-account-role
 
-### clouddrove/client-vpn/aws
-
-This terraform module is used for create AWS Client VPN service to manage internal AWS resources.
-
-- source: `clouddrove/client-vpn/aws`
-- version: `1.0.10`
-- repository: https://github.com/clouddrove/terraform-aws-client-vpn
-
 ### clouddrove/dynamodb/aws
 
 This terraform module is used for create dynamodb resources in AWS.
@@ -264,6 +256,14 @@ This terraform module is used for create dynamodb resources in AWS.
 - source: `clouddrove/dynamodb/aws`
 - version: `1.1.0`
 - repository: https://github.com/clouddrove/terraform-aws-dynamodb
+
+### clouddrove/client-vpn/aws
+
+This terraform module is used for create AWS Client VPN service to manage internal AWS resources.
+
+- source: `clouddrove/client-vpn/aws`
+- version: `1.0.10`
+- repository: https://github.com/clouddrove/terraform-aws-client-vpn
 
 ### clouddrove/cloudtrail/aws
 
@@ -735,14 +735,6 @@ About This terraform module is designed to create Azure Log Analytics resources.
 - version: `2.1.1`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-log-analytics
 
-### terraform-az-modules/key-vault/azurerm
-
-Terraform module to create key-vault resource on AZURE. Azure Key Vault is a cloud service provided by Microsoft Azure that allows you to securely store and manage cryptographic keys, secrets, certificates, and other sensitive information.
-
-- source: `terraform-az-modules/key-vault/azurerm`
-- version: `3.2.1`
-- repository: https://github.com/terraform-az-modules/terraform-azurerm-key-vault
-
 ### terraform-az-modules/private-dns/azurerm
 
 A Terraform module to provision and manage Azure Private DNS Zones for supported PaaS services such as Azure Container Registry (ACR), Key Vault, MySQL Flexible Server, and others.
@@ -750,6 +742,14 @@ A Terraform module to provision and manage Azure Private DNS Zones for supported
 - source: `terraform-az-modules/private-dns/azurerm`
 - version: `1.0.8`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-private-dns
+
+### terraform-az-modules/key-vault/azurerm
+
+Terraform module to create key-vault resource on AZURE. Azure Key Vault is a cloud service provided by Microsoft Azure that allows you to securely store and manage cryptographic keys, secrets, certificates, and other sensitive information.
+
+- source: `terraform-az-modules/key-vault/azurerm`
+- version: `3.2.1`
+- repository: https://github.com/terraform-az-modules/terraform-azurerm-key-vault
 
 ### terraform-az-modules/nsg/azurerm
 
@@ -953,14 +953,6 @@ Terraform module for static-web-app
 - version: `1.0.0`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-static-web-app
 
-### terraform-az-modules/flexible-mysql/azurerm
-
-Terraform module to create flexible-MySQL resource on AZURE. Azure offers a managed MySQL database service called Azure Database for MySQL, which provides a flexible and scalable solution for hosting MySQL-based applications in the cloud.
-
-- source: `terraform-az-modules/flexible-mysql/azurerm`
-- version: `1.0.1`
-- repository: https://github.com/terraform-az-modules/terraform-azurerm-flexible-mysql
-
 ### terraform-az-modules/databricks/azurerm
 
 This terraform module is designed to create Azure Databricks resources. Azure Databricks is a fully managed first-party service that enables an open data lakehouse in Azure.
@@ -968,6 +960,14 @@ This terraform module is designed to create Azure Databricks resources. Azure Da
 - source: `terraform-az-modules/databricks/azurerm`
 - version: `1.0.6`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-databricks
+
+### terraform-az-modules/flexible-mysql/azurerm
+
+Terraform module to create flexible-MySQL resource on AZURE. Azure offers a managed MySQL database service called Azure Database for MySQL, which provides a flexible and scalable solution for hosting MySQL-based applications in the cloud.
+
+- source: `terraform-az-modules/flexible-mysql/azurerm`
+- version: `1.0.1`
+- repository: https://github.com/terraform-az-modules/terraform-azurerm-flexible-mysql
 
 ### terraform-az-modules/vmss-agent/azurerm
 
