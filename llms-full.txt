@@ -2,7 +2,7 @@
 
 > Every addressable Terraform module and submodule CloudDrove maintains: 162 modules and 99 submodules, 261 total. Each line is a usable Terraform `source` value.
 
-Generated 2026-12-12T03:11:57Z.
+Generated 2026-12-13T03:12:25Z.
 
 ## Usage
 
@@ -126,7 +126,7 @@ Terraform module is used to setup SNS service to manage notifications on applica
 Terraform module to create an EC2 resource on AWS with Elastic IP Addresses and Elastic Block Store.
 
 - source: `clouddrove/ec2/aws`
-- version: `2.1.0`
+- version: `2.1.1`
 - repository: https://github.com/clouddrove/terraform-aws-ec2
 
 ### clouddrove/acm/aws
@@ -953,14 +953,6 @@ Terraform module for static-web-app
 - version: `1.0.0`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-static-web-app
 
-### terraform-az-modules/databricks/azurerm
-
-This terraform module is designed to create Azure Databricks resources. Azure Databricks is a fully managed first-party service that enables an open data lakehouse in Azure.
-
-- source: `terraform-az-modules/databricks/azurerm`
-- version: `1.0.6`
-- repository: https://github.com/terraform-az-modules/terraform-azurerm-databricks
-
 ### terraform-az-modules/flexible-mysql/azurerm
 
 Terraform module to create flexible-MySQL resource on AZURE. Azure offers a managed MySQL database service called Azure Database for MySQL, which provides a flexible and scalable solution for hosting MySQL-based applications in the cloud.
@@ -968,6 +960,14 @@ Terraform module to create flexible-MySQL resource on AZURE. Azure offers a mana
 - source: `terraform-az-modules/flexible-mysql/azurerm`
 - version: `1.0.1`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-flexible-mysql
+
+### terraform-az-modules/databricks/azurerm
+
+This terraform module is designed to create Azure Databricks resources. Azure Databricks is a fully managed first-party service that enables an open data lakehouse in Azure.
+
+- source: `terraform-az-modules/databricks/azurerm`
+- version: `1.0.6`
+- repository: https://github.com/terraform-az-modules/terraform-azurerm-databricks
 
 ### terraform-az-modules/vmss-agent/azurerm
 
@@ -1340,21 +1340,6 @@ Terraform module for Hetzner Object Storage buckets (S3 compatible) using the Mi
 
 ## Cloudflare (terraform-cf-modules)
 
-### terraform-cf-modules/zone/cloudflare
-
-Terraform module for Cloudflare zones, DNS records, DNSSEC, TLS, custom hostnames and cache
-
-- source: `terraform-cf-modules/zone/cloudflare`
-- version: `0.0.2`
-- repository: https://github.com/terraform-cf-modules/terraform-cloudflare-zone
-- submodules:
-  - `terraform-cf-modules/zone/cloudflare//modules/cache`
-  - `terraform-cf-modules/zone/cloudflare//modules/custom-hostname`
-  - `terraform-cf-modules/zone/cloudflare//modules/dns-record`
-  - `terraform-cf-modules/zone/cloudflare//modules/dnssec`
-  - `terraform-cf-modules/zone/cloudflare//modules/settings`
-  - `terraform-cf-modules/zone/cloudflare//modules/ssl`
-
 ### terraform-cf-modules/zero-trust/cloudflare
 
 Terraform module for Cloudflare Zero Trust: Access, Gateway, Tunnels, device posture and DLP
@@ -1371,6 +1356,21 @@ Terraform module for Cloudflare Zero Trust: Access, Gateway, Tunnels, device pos
   - `terraform-cf-modules/zero-trust/cloudflare//modules/identity`
   - `terraform-cf-modules/zero-trust/cloudflare//modules/service-token`
   - `terraform-cf-modules/zero-trust/cloudflare//modules/tunnel`
+
+### terraform-cf-modules/zone/cloudflare
+
+Terraform module for Cloudflare zones, DNS records, DNSSEC, TLS, custom hostnames and cache
+
+- source: `terraform-cf-modules/zone/cloudflare`
+- version: `0.0.2`
+- repository: https://github.com/terraform-cf-modules/terraform-cloudflare-zone
+- submodules:
+  - `terraform-cf-modules/zone/cloudflare//modules/cache`
+  - `terraform-cf-modules/zone/cloudflare//modules/custom-hostname`
+  - `terraform-cf-modules/zone/cloudflare//modules/dns-record`
+  - `terraform-cf-modules/zone/cloudflare//modules/dnssec`
+  - `terraform-cf-modules/zone/cloudflare//modules/settings`
+  - `terraform-cf-modules/zone/cloudflare//modules/ssl`
 
 ### terraform-cf-modules/security/cloudflare
 
