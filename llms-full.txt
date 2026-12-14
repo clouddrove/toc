@@ -2,7 +2,7 @@
 
 > Every addressable Terraform module and submodule CloudDrove maintains: 162 modules and 99 submodules, 261 total. Each line is a usable Terraform `source` value.
 
-Generated 2026-12-13T03:12:25Z.
+Generated 2026-12-14T03:14:24Z.
 
 ## Usage
 
@@ -929,14 +929,6 @@ This Terraform module is used to create Azure Devops Managed devops pool on AZUR
 - version: `1.0.1`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-managed-devops-pool
 
-### terraform-az-modules/app-service/azurerm
-
-About This terraform module is designed to create Azure Databricks resources. Azure App Service is an HTTP-based service for hosting web applications, REST APIs, and mobile back ends. You can develop in your favorite language, be it . NET, . NET Core, Java, Ruby, Node
-
-- source: `terraform-az-modules/app-service/azurerm`
-- version: `2.1.0`
-- repository: https://github.com/terraform-az-modules/terraform-azurerm-app-service
-
 ### terraform-az-modules/service-principle/azurerm
 
 Terraform module for service-principle
@@ -944,6 +936,14 @@ Terraform module for service-principle
 - source: `terraform-az-modules/service-principle/azurerm`
 - version: `1.0.0`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-service-principle
+
+### terraform-az-modules/app-service/azurerm
+
+About This terraform module is designed to create Azure Databricks resources. Azure App Service is an HTTP-based service for hosting web applications, REST APIs, and mobile back ends. You can develop in your favorite language, be it . NET, . NET Core, Java, Ruby, Node
+
+- source: `terraform-az-modules/app-service/azurerm`
+- version: `2.1.0`
+- repository: https://github.com/terraform-az-modules/terraform-azurerm-app-service
 
 ### terraform-az-modules/static-web-app/azurerm
 
@@ -953,14 +953,6 @@ Terraform module for static-web-app
 - version: `1.0.0`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-static-web-app
 
-### terraform-az-modules/flexible-mysql/azurerm
-
-Terraform module to create flexible-MySQL resource on AZURE. Azure offers a managed MySQL database service called Azure Database for MySQL, which provides a flexible and scalable solution for hosting MySQL-based applications in the cloud.
-
-- source: `terraform-az-modules/flexible-mysql/azurerm`
-- version: `1.0.1`
-- repository: https://github.com/terraform-az-modules/terraform-azurerm-flexible-mysql
-
 ### terraform-az-modules/databricks/azurerm
 
 This terraform module is designed to create Azure Databricks resources. Azure Databricks is a fully managed first-party service that enables an open data lakehouse in Azure.
@@ -969,13 +961,13 @@ This terraform module is designed to create Azure Databricks resources. Azure Da
 - version: `1.0.6`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-databricks
 
-### terraform-az-modules/vmss-agent/azurerm
+### terraform-az-modules/flexible-mysql/azurerm
 
-Resource to create  Azure vmss agent for Azure devops . A "Terraform VMSS agent" refers to a self-hosted agent for a CI/CD platform (like Azure DevOps) that is deployed and managed within an Azure Virtual Machine Scale Set (VMSS) using Terraform.
+Terraform module to create flexible-MySQL resource on AZURE. Azure offers a managed MySQL database service called Azure Database for MySQL, which provides a flexible and scalable solution for hosting MySQL-based applications in the cloud.
 
-- source: `terraform-az-modules/vmss-agent/azurerm`
-- version: `1.1.0`
-- repository: https://github.com/terraform-az-modules/terraform-azurerm-vmss-agent
+- source: `terraform-az-modules/flexible-mysql/azurerm`
+- version: `1.0.1`
+- repository: https://github.com/terraform-az-modules/terraform-azurerm-flexible-mysql
 
 ### terraform-az-modules/sql-managed-instance/azurerm
 
@@ -984,6 +976,14 @@ Terraform module to create Sql managed instance resources . Azure SQL Managed In
 - source: `terraform-az-modules/sql-managed-instance/azurerm`
 - version: `3.0.1`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-sql-managed-instance
+
+### terraform-az-modules/vmss-agent/azurerm
+
+Resource to create  Azure vmss agent for Azure devops . A "Terraform VMSS agent" refers to a self-hosted agent for a CI/CD platform (like Azure DevOps) that is deployed and managed within an Azure Virtual Machine Scale Set (VMSS) using Terraform.
+
+- source: `terraform-az-modules/vmss-agent/azurerm`
+- version: `1.1.0`
+- repository: https://github.com/terraform-az-modules/terraform-azurerm-vmss-agent
 
 ### terraform-az-modules/virtual-wan/azurerm
 
