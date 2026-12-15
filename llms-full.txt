@@ -2,7 +2,7 @@
 
 > Every addressable Terraform module and submodule CloudDrove maintains: 162 modules and 99 submodules, 261 total. Each line is a usable Terraform `source` value.
 
-Generated 2026-12-14T03:14:24Z.
+Generated 2026-12-15T03:12:40Z.
 
 ## Usage
 
@@ -185,14 +185,6 @@ Terraform module to create an Elasticsearch resource on AWS.
 - version: `1.0.2`
 - repository: https://github.com/clouddrove/terraform-aws-elasticsearch
 
-### clouddrove/secrets-manager/aws
-
-Terraform module to create Secret Manager resource on AWS for manage our secret variables.
-
-- source: `clouddrove/secrets-manager/aws`
-- version: `2.0.1`
-- repository: https://github.com/clouddrove/terraform-aws-secrets-manager
-
 ### clouddrove/keypair/aws
 
 Terraform module for generating or importing an SSH public key file into AWS.
@@ -200,6 +192,14 @@ Terraform module for generating or importing an SSH public key file into AWS.
 - source: `clouddrove/keypair/aws`
 - version: `1.3.4`
 - repository: https://github.com/clouddrove/terraform-aws-keypair
+
+### clouddrove/secrets-manager/aws
+
+Terraform module to create Secret Manager resource on AWS for manage our secret variables.
+
+- source: `clouddrove/secrets-manager/aws`
+- version: `2.0.1`
+- repository: https://github.com/clouddrove/terraform-aws-secrets-manager
 
 ### clouddrove/cognito/aws
 
@@ -217,6 +217,14 @@ Terraform module to create SQS resource on AWS for managing queue.
 - version: `1.3.1`
 - repository: https://github.com/clouddrove/terraform-aws-sqs
 
+### clouddrove/waf/aws
+
+This Terraform module is used to create waf on AWS. WAF (Web Application Firewall) is a cloud-based firewall service. It helps protect web applications from common web exploits and provides customizable security rules to filter and monitor incoming web traffic.
+
+- source: `clouddrove/waf/aws`
+- version: `2.1.3`
+- repository: https://github.com/clouddrove/terraform-aws-waf
+
 ### clouddrove/sftp/aws
 
 This terraform module is used to create sftp on AWS for S3.
@@ -225,13 +233,13 @@ This terraform module is used to create sftp on AWS for S3.
 - version: `1.3.4`
 - repository: https://github.com/clouddrove/terraform-aws-sftp
 
-### clouddrove/waf/aws
+### clouddrove/dynamodb/aws
 
-This Terraform module is used to create waf on AWS. WAF (Web Application Firewall) is a cloud-based firewall service. It helps protect web applications from common web exploits and provides customizable security rules to filter and monitor incoming web traffic.
+This terraform module is used for create dynamodb resources in AWS.
 
-- source: `clouddrove/waf/aws`
-- version: `2.1.3`
-- repository: https://github.com/clouddrove/terraform-aws-waf
+- source: `clouddrove/dynamodb/aws`
+- version: `1.1.0`
+- repository: https://github.com/clouddrove/terraform-aws-dynamodb
 
 ### clouddrove/alb/aws
 
@@ -248,14 +256,6 @@ This terraform module is used to create an IAM Role to access another AWS accoun
 - source: `clouddrove/cross-account-role/aws`
 - version: `0.15.1`
 - repository: https://github.com/clouddrove/terraform-aws-cross-account-role
-
-### clouddrove/dynamodb/aws
-
-This terraform module is used for create dynamodb resources in AWS.
-
-- source: `clouddrove/dynamodb/aws`
-- version: `1.1.0`
-- repository: https://github.com/clouddrove/terraform-aws-dynamodb
 
 ### clouddrove/client-vpn/aws
 
@@ -305,16 +305,6 @@ Terraform module provisions CloudFront CDN resource on AWS.
 - version: `1.2.0`
 - repository: https://github.com/clouddrove/terraform-aws-cloudfront
 
-### clouddrove/eks-addons/aws
-
-Terraform module for installing and managing Helm-based Kubernetes add-ons on Amazon EKS.
-
-- source: `clouddrove/eks-addons/aws`
-- version: `0.4.0`
-- repository: https://github.com/clouddrove/terraform-aws-eks-addons
-- submodules:
-  - `clouddrove/eks-addons/aws//modules/irsa`
-
 ### clouddrove/security-hub/aws
 
 This terraform module creates set of Security hub. AWS Security Hub is a comprehensive security service that helps you centralize and automate security findings across your AWS accounts
@@ -331,6 +321,16 @@ Terraform module will be created EC2 modulewith Autoscaling group.
 - version: `1.5.0`
 - repository: https://github.com/clouddrove/terraform-aws-ec2-autoscaling
 
+### clouddrove/eks-addons/aws
+
+Terraform module for installing and managing Helm-based Kubernetes add-ons on Amazon EKS.
+
+- source: `clouddrove/eks-addons/aws`
+- version: `0.4.0`
+- repository: https://github.com/clouddrove/terraform-aws-eks-addons
+- submodules:
+  - `clouddrove/eks-addons/aws//modules/irsa`
+
 ### clouddrove/efs/aws
 
 Terraform module to create or deploy EFS on AWS.
@@ -339,14 +339,6 @@ Terraform module to create or deploy EFS on AWS.
 - version: `2.0.1`
 - repository: https://github.com/clouddrove/terraform-aws-efs
 
-### clouddrove/transit-gateway/aws
-
-Terraform module to create Transit gateway resource on AWS.
-
-- source: `clouddrove/transit-gateway/aws`
-- version: `2.0.1`
-- repository: https://github.com/clouddrove/terraform-aws-transit-gateway
-
 ### clouddrove/cloudwatch-dashboard/aws
 
 This Terraform module creates Cloudwatch Alarm on AWS for monitoring AWS services.
@@ -354,6 +346,14 @@ This Terraform module creates Cloudwatch Alarm on AWS for monitoring AWS service
 - source: `clouddrove/cloudwatch-dashboard/aws`
 - version: `1.0.1`
 - repository: https://github.com/clouddrove/terraform-aws-cloudwatch-dashboard
+
+### clouddrove/transit-gateway/aws
+
+Terraform module to create Transit gateway resource on AWS.
+
+- source: `clouddrove/transit-gateway/aws`
+- version: `2.0.1`
+- repository: https://github.com/clouddrove/terraform-aws-transit-gateway
 
 ### clouddrove/multi-account-peering/aws
 
@@ -507,14 +507,6 @@ Terraform module which creates IAM resources on AWS
   - `clouddrove/iam/aws//modules/iam-read-only-policy`
   - `clouddrove/iam/aws//modules/iam-user`
 
-### clouddrove/cloudwatch-synthetics/aws
-
-CloudWatch Synthetic Canaries are scripts that monitor your endpoints and APIs from the outside-in. Canaries help you check the availability and latency of your web services
-
-- source: `clouddrove/cloudwatch-synthetics/aws`
-- version: `1.3.2`
-- repository: https://github.com/clouddrove/terraform-aws-cloudwatch-synthetics
-
 ### clouddrove/bastion/aws
 
 Terraform module for an SSM-only AWS bastion: no SSH key, no public IP, no inbound rules. Composed from published CloudDrove modules.
@@ -522,6 +514,14 @@ Terraform module for an SSM-only AWS bastion: no SSH key, no public IP, no inbou
 - source: `clouddrove/bastion/aws`
 - version: `1.0.1`
 - repository: https://github.com/clouddrove/terraform-aws-bastion
+
+### clouddrove/cloudwatch-synthetics/aws
+
+CloudWatch Synthetic Canaries are scripts that monitor your endpoints and APIs from the outside-in. Canaries help you check the availability and latency of your web services
+
+- source: `clouddrove/cloudwatch-synthetics/aws`
+- version: `1.3.2`
+- repository: https://github.com/clouddrove/terraform-aws-cloudwatch-synthetics
 
 ### clouddrove/athena/aws
 
@@ -969,14 +969,6 @@ Terraform module to create flexible-MySQL resource on AZURE. Azure offers a mana
 - version: `1.0.1`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-flexible-mysql
 
-### terraform-az-modules/sql-managed-instance/azurerm
-
-Terraform module to create Sql managed instance resources . Azure SQL Managed Instance is a Platform-as-a-Service (PaaS) offering that provides near 100% compatibility with the SQL Server Enterprise Edition, designed for easy "lift-and-shift" migration of on-premises SQL Server apps to the cloud with minimal changes.
-
-- source: `terraform-az-modules/sql-managed-instance/azurerm`
-- version: `3.0.1`
-- repository: https://github.com/terraform-az-modules/terraform-azurerm-sql-managed-instance
-
 ### terraform-az-modules/vmss-agent/azurerm
 
 Resource to create  Azure vmss agent for Azure devops . A "Terraform VMSS agent" refers to a self-hosted agent for a CI/CD platform (like Azure DevOps) that is deployed and managed within an Azure Virtual Machine Scale Set (VMSS) using Terraform.
@@ -984,6 +976,14 @@ Resource to create  Azure vmss agent for Azure devops . A "Terraform VMSS agent"
 - source: `terraform-az-modules/vmss-agent/azurerm`
 - version: `1.1.0`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-vmss-agent
+
+### terraform-az-modules/sql-managed-instance/azurerm
+
+Terraform module to create Sql managed instance resources . Azure SQL Managed Instance is a Platform-as-a-Service (PaaS) offering that provides near 100% compatibility with the SQL Server Enterprise Edition, designed for easy "lift-and-shift" migration of on-premises SQL Server apps to the cloud with minimal changes.
+
+- source: `terraform-az-modules/sql-managed-instance/azurerm`
+- version: `3.0.1`
+- repository: https://github.com/terraform-az-modules/terraform-azurerm-sql-managed-instance
 
 ### terraform-az-modules/virtual-wan/azurerm
 
