@@ -2,7 +2,7 @@
 
 > Every addressable Terraform module and submodule CloudDrove maintains: 162 modules and 99 submodules, 261 total. Each line is a usable Terraform `source` value.
 
-Generated 2026-12-15T03:12:40Z.
+Generated 2026-12-16T03:08:43Z.
 
 ## Usage
 
@@ -36,7 +36,7 @@ This terraform module creates a KMS Customer Master Key (CMK) and its alias.
 Terraform module to create Iam role resource on AWS.
 
 - source: `clouddrove/iam-role/aws`
-- version: `1.4.0`
+- version: `1.5.0`
 - repository: https://github.com/clouddrove/terraform-aws-iam-role
 - submodules:
   - `clouddrove/iam-role/aws//modules/aws_github_oidc_role`
@@ -185,6 +185,14 @@ Terraform module to create an Elasticsearch resource on AWS.
 - version: `1.0.2`
 - repository: https://github.com/clouddrove/terraform-aws-elasticsearch
 
+### clouddrove/sqs/aws
+
+Terraform module to create SQS resource on AWS for managing queue.
+
+- source: `clouddrove/sqs/aws`
+- version: `1.3.1`
+- repository: https://github.com/clouddrove/terraform-aws-sqs
+
 ### clouddrove/keypair/aws
 
 Terraform module for generating or importing an SSH public key file into AWS.
@@ -209,13 +217,13 @@ Terraform module to create an Cognito resource on AWS.
 - version: `1.0.2`
 - repository: https://github.com/clouddrove/terraform-aws-cognito
 
-### clouddrove/sqs/aws
+### clouddrove/dynamodb/aws
 
-Terraform module to create SQS resource on AWS for managing queue.
+This terraform module is used for create dynamodb resources in AWS.
 
-- source: `clouddrove/sqs/aws`
-- version: `1.3.1`
-- repository: https://github.com/clouddrove/terraform-aws-sqs
+- source: `clouddrove/dynamodb/aws`
+- version: `1.1.0`
+- repository: https://github.com/clouddrove/terraform-aws-dynamodb
 
 ### clouddrove/waf/aws
 
@@ -232,14 +240,6 @@ This terraform module is used to create sftp on AWS for S3.
 - source: `clouddrove/sftp/aws`
 - version: `1.3.4`
 - repository: https://github.com/clouddrove/terraform-aws-sftp
-
-### clouddrove/dynamodb/aws
-
-This terraform module is used for create dynamodb resources in AWS.
-
-- source: `clouddrove/dynamodb/aws`
-- version: `1.1.0`
-- repository: https://github.com/clouddrove/terraform-aws-dynamodb
 
 ### clouddrove/alb/aws
 
@@ -624,6 +624,14 @@ This terraform module create a aws Global Accelerator resources in AWS. AWS Glob
 - version: `1.4.1`
 - repository: https://github.com/clouddrove/terraform-aws-global-accelerator
 
+### clouddrove/mq/aws
+
+Terraform module for provisioning an AmazonMQ broker instance.
+
+- source: `clouddrove/mq/aws`
+- version: `0.0.3`
+- repository: https://github.com/clouddrove/terraform-aws-mq
+
 ### clouddrove/autoscaling/aws
 
 Terraform module which creates Auto Scaling resources on AWS
@@ -639,14 +647,6 @@ Terraform module will be create AWS bedrock service
 - source: `git::https://github.com/clouddrove/terraform-aws-bedrock.git` (not yet on the Terraform Registry)
 - version: `v1.0.0`
 - repository: https://github.com/clouddrove/terraform-aws-bedrock
-
-### clouddrove/mq/aws
-
-Terraform module for provisioning an AmazonMQ broker instance.
-
-- source: `git::https://github.com/clouddrove/terraform-aws-mq.git` (not yet on the Terraform Registry)
-- version: `v0.0.3`
-- repository: https://github.com/clouddrove/terraform-aws-mq
 
 ### clouddrove/redshift/aws
 
@@ -969,14 +969,6 @@ Terraform module to create flexible-MySQL resource on AZURE. Azure offers a mana
 - version: `1.0.1`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-flexible-mysql
 
-### terraform-az-modules/vmss-agent/azurerm
-
-Resource to create  Azure vmss agent for Azure devops . A "Terraform VMSS agent" refers to a self-hosted agent for a CI/CD platform (like Azure DevOps) that is deployed and managed within an Azure Virtual Machine Scale Set (VMSS) using Terraform.
-
-- source: `terraform-az-modules/vmss-agent/azurerm`
-- version: `1.1.0`
-- repository: https://github.com/terraform-az-modules/terraform-azurerm-vmss-agent
-
 ### terraform-az-modules/sql-managed-instance/azurerm
 
 Terraform module to create Sql managed instance resources . Azure SQL Managed Instance is a Platform-as-a-Service (PaaS) offering that provides near 100% compatibility with the SQL Server Enterprise Edition, designed for easy "lift-and-shift" migration of on-premises SQL Server apps to the cloud with minimal changes.
@@ -984,6 +976,14 @@ Terraform module to create Sql managed instance resources . Azure SQL Managed In
 - source: `terraform-az-modules/sql-managed-instance/azurerm`
 - version: `3.0.1`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-sql-managed-instance
+
+### terraform-az-modules/vmss-agent/azurerm
+
+Resource to create  Azure vmss agent for Azure devops . A "Terraform VMSS agent" refers to a self-hosted agent for a CI/CD platform (like Azure DevOps) that is deployed and managed within an Azure Virtual Machine Scale Set (VMSS) using Terraform.
+
+- source: `terraform-az-modules/vmss-agent/azurerm`
+- version: `1.1.0`
+- repository: https://github.com/terraform-az-modules/terraform-azurerm-vmss-agent
 
 ### terraform-az-modules/virtual-wan/azurerm
 

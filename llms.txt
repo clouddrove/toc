@@ -4,7 +4,7 @@
 
 Modules are addressed as `<namespace>/<name>/<provider>`. Submodules use the double slash form `<namespace>/<name>/<provider>//modules/<submodule>`.
 
-Generated 2026-12-15T03:12:40Z.
+Generated 2026-12-16T03:08:43Z.
 
 ## Catalog
 
@@ -36,13 +36,13 @@ Generated 2026-12-15T03:12:40Z.
 - [clouddrove/cloudwatch-event-rule/aws](https://registry.terraform.io/modules/clouddrove/cloudwatch-event-rule/aws): Terraform module to create cloudwatch event rule on AWS.
 - [clouddrove/route53/aws](https://registry.terraform.io/modules/clouddrove/route53/aws): Terraform module to create Route53 resource on AWS for zone and record set.
 - [clouddrove/elasticsearch/aws](https://registry.terraform.io/modules/clouddrove/elasticsearch/aws): Terraform module to create an Elasticsearch resource on AWS.
+- [clouddrove/sqs/aws](https://registry.terraform.io/modules/clouddrove/sqs/aws): Terraform module to create SQS resource on AWS for managing queue.
 - [clouddrove/keypair/aws](https://registry.terraform.io/modules/clouddrove/keypair/aws): Terraform module for generating or importing an SSH public key file into AWS.
 - [clouddrove/secrets-manager/aws](https://registry.terraform.io/modules/clouddrove/secrets-manager/aws): Terraform module to create Secret Manager resource on AWS for manage our secret variables.
 - [clouddrove/cognito/aws](https://registry.terraform.io/modules/clouddrove/cognito/aws): Terraform module to create an Cognito resource on AWS.
-- [clouddrove/sqs/aws](https://registry.terraform.io/modules/clouddrove/sqs/aws): Terraform module to create SQS resource on AWS for managing queue.
+- [clouddrove/dynamodb/aws](https://registry.terraform.io/modules/clouddrove/dynamodb/aws): This terraform module is used for create dynamodb resources in AWS.
 - [clouddrove/waf/aws](https://registry.terraform.io/modules/clouddrove/waf/aws): This Terraform module is used to create waf on AWS. WAF (Web Application Firewall) is a cloud-based firewall service. It helps protect web applications from common web exploits and provides customizable security rules to filter and monitor incoming web traffic.
 - [clouddrove/sftp/aws](https://registry.terraform.io/modules/clouddrove/sftp/aws): This terraform module is used to create sftp on AWS for S3.
-- [clouddrove/dynamodb/aws](https://registry.terraform.io/modules/clouddrove/dynamodb/aws): This terraform module is used for create dynamodb resources in AWS.
 - [clouddrove/alb/aws](https://registry.terraform.io/modules/clouddrove/alb/aws): This terraform module is used to create ALB on AWS.
 - [clouddrove/cross-account-role/aws](https://registry.terraform.io/modules/clouddrove/cross-account-role/aws): This terraform module is used to create an IAM Role to access another AWS account inventory.
 - [clouddrove/client-vpn/aws](https://registry.terraform.io/modules/clouddrove/client-vpn/aws): This terraform module is used for create AWS Client VPN service to manage internal AWS resources.
@@ -87,9 +87,9 @@ Generated 2026-12-15T03:12:40Z.
 - [clouddrove/cloudtrail-baseline/aws](https://registry.terraform.io/modules/clouddrove/cloudtrail-baseline/aws): Terraform module to create an cloudtrail resource on AWS with S3 encryption with KMS key
 - [clouddrove/karpenter/aws](https://registry.terraform.io/modules/clouddrove/karpenter/aws): A Terraform module to create karpenter resource on AWS.
 - [clouddrove/global-accelerator/aws](https://registry.terraform.io/modules/clouddrove/global-accelerator/aws): This terraform module create a aws Global Accelerator resources in AWS. AWS Global Accelerator is a networking service that helps you improve the availability, performance, and security of your public applications.
+- [clouddrove/mq/aws](https://registry.terraform.io/modules/clouddrove/mq/aws): Terraform module for provisioning an AmazonMQ broker instance.
 - [terraform-aws-autoscaling](https://github.com/clouddrove/terraform-aws-autoscaling): Terraform module which creates Auto Scaling resources on AWS [not yet on the Terraform Registry]
 - [terraform-aws-bedrock](https://github.com/clouddrove/terraform-aws-bedrock): Terraform module will be create AWS bedrock service [not yet on the Terraform Registry]
-- [terraform-aws-mq](https://github.com/clouddrove/terraform-aws-mq): Terraform module for provisioning an AmazonMQ broker instance. [not yet on the Terraform Registry]
 - [terraform-aws-redshift](https://github.com/clouddrove/terraform-aws-redshift): This is for aws redshift clustner creation module. [not yet on the Terraform Registry]
 - [terraform-aws-reference-architecture](https://github.com/clouddrove/terraform-aws-reference-architecture): This repo is used as a sample refrence architecture to manage internal projects terraform. [not yet on the Terraform Registry]
 - [terraform-aws-s3-multiaccount-replication](https://github.com/clouddrove/terraform-aws-s3-multiaccount-replication): This terraform module is used for s3 replication between multiple account [not yet on the Terraform Registry]
@@ -132,8 +132,8 @@ Generated 2026-12-15T03:12:40Z.
 - [terraform-az-modules/static-web-app/azurerm](https://registry.terraform.io/modules/terraform-az-modules/static-web-app/azurerm): Terraform module for static-web-app
 - [terraform-az-modules/databricks/azurerm](https://registry.terraform.io/modules/terraform-az-modules/databricks/azurerm): This terraform module is designed to create Azure Databricks resources. Azure Databricks is a fully managed first-party service that enables an open data lakehouse in Azure.
 - [terraform-az-modules/flexible-mysql/azurerm](https://registry.terraform.io/modules/terraform-az-modules/flexible-mysql/azurerm): Terraform module to create flexible-MySQL resource on AZURE. Azure offers a managed MySQL database service called Azure Database for MySQL, which provides a flexible and scalable solution for hosting MySQL-based applications in the cloud.
-- [terraform-az-modules/vmss-agent/azurerm](https://registry.terraform.io/modules/terraform-az-modules/vmss-agent/azurerm): Resource to create  Azure vmss agent for Azure devops . A "Terraform VMSS agent" refers to a self-hosted agent for a CI/CD platform (like Azure DevOps) that is deployed and managed within an Azure Virtual Machine Scale Set (VMSS) using Terraform.
 - [terraform-az-modules/sql-managed-instance/azurerm](https://registry.terraform.io/modules/terraform-az-modules/sql-managed-instance/azurerm): Terraform module to create Sql managed instance resources . Azure SQL Managed Instance is a Platform-as-a-Service (PaaS) offering that provides near 100% compatibility with the SQL Server Enterprise Edition, designed for easy "lift-and-shift" migration of on-premises SQL Server apps to the cloud with minimal changes.
+- [terraform-az-modules/vmss-agent/azurerm](https://registry.terraform.io/modules/terraform-az-modules/vmss-agent/azurerm): Resource to create  Azure vmss agent for Azure devops . A "Terraform VMSS agent" refers to a self-hosted agent for a CI/CD platform (like Azure DevOps) that is deployed and managed within an Azure Virtual Machine Scale Set (VMSS) using Terraform.
 - [terraform-az-modules/virtual-wan/azurerm](https://registry.terraform.io/modules/terraform-az-modules/virtual-wan/azurerm): Terraform module to create and manage Azure Virtual WAN, hubs, gateways, VPN sites and hub connections.
 - [terraform-az-modules/eventhub/azurerm](https://registry.terraform.io/modules/terraform-az-modules/eventhub/azurerm): This Terraform module is used to create Azure eventhub  resource on AZURE. Azure Event Hubs is a fully managed, high-throughput real-time data ingestion and streaming platform designed for big data, capable of receiving millions of events per second with low latency.
 - [terraform-az-modules/firewall/azurerm](https://registry.terraform.io/modules/terraform-az-modules/firewall/azurerm): This Terraform module is used to create firewall resource on AZURE. AZURE Firewall is a managed network security service provided by Microsoft Azure.
