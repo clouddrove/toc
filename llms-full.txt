@@ -2,7 +2,7 @@
 
 > Every addressable Terraform module and submodule CloudDrove maintains: 162 modules and 99 submodules, 261 total. Each line is a usable Terraform `source` value.
 
-Generated 2026-12-16T03:08:43Z.
+Generated 2026-12-17T03:08:49Z.
 
 ## Usage
 
@@ -126,7 +126,7 @@ Terraform module is used to setup SNS service to manage notifications on applica
 Terraform module to create an EC2 resource on AWS with Elastic IP Addresses and Elastic Block Store.
 
 - source: `clouddrove/ec2/aws`
-- version: `2.1.1`
+- version: `2.1.0`
 - repository: https://github.com/clouddrove/terraform-aws-ec2
 
 ### clouddrove/acm/aws
@@ -177,14 +177,6 @@ Terraform module to create Route53 resource on AWS for zone and record set.
 - version: `1.0.4`
 - repository: https://github.com/clouddrove/terraform-aws-route53
 
-### clouddrove/elasticsearch/aws
-
-Terraform module to create an Elasticsearch resource on AWS.
-
-- source: `clouddrove/elasticsearch/aws`
-- version: `1.0.2`
-- repository: https://github.com/clouddrove/terraform-aws-elasticsearch
-
 ### clouddrove/sqs/aws
 
 Terraform module to create SQS resource on AWS for managing queue.
@@ -193,6 +185,14 @@ Terraform module to create SQS resource on AWS for managing queue.
 - version: `1.3.1`
 - repository: https://github.com/clouddrove/terraform-aws-sqs
 
+### clouddrove/elasticsearch/aws
+
+Terraform module to create an Elasticsearch resource on AWS.
+
+- source: `clouddrove/elasticsearch/aws`
+- version: `1.0.2`
+- repository: https://github.com/clouddrove/terraform-aws-elasticsearch
+
 ### clouddrove/keypair/aws
 
 Terraform module for generating or importing an SSH public key file into AWS.
@@ -200,6 +200,14 @@ Terraform module for generating or importing an SSH public key file into AWS.
 - source: `clouddrove/keypair/aws`
 - version: `1.3.4`
 - repository: https://github.com/clouddrove/terraform-aws-keypair
+
+### clouddrove/dynamodb/aws
+
+This terraform module is used for create dynamodb resources in AWS.
+
+- source: `clouddrove/dynamodb/aws`
+- version: `1.1.0`
+- repository: https://github.com/clouddrove/terraform-aws-dynamodb
 
 ### clouddrove/secrets-manager/aws
 
@@ -216,14 +224,6 @@ Terraform module to create an Cognito resource on AWS.
 - source: `clouddrove/cognito/aws`
 - version: `1.0.2`
 - repository: https://github.com/clouddrove/terraform-aws-cognito
-
-### clouddrove/dynamodb/aws
-
-This terraform module is used for create dynamodb resources in AWS.
-
-- source: `clouddrove/dynamodb/aws`
-- version: `1.1.0`
-- repository: https://github.com/clouddrove/terraform-aws-dynamodb
 
 ### clouddrove/waf/aws
 
@@ -387,14 +387,6 @@ Terraform module to create Lightsail instance, Lightsail Key Pair (Optional), Li
 - version: `1.3.2`
 - repository: https://github.com/clouddrove/terraform-aws-lightsail
 
-### clouddrove/lambda-site-monitor/aws
-
-Terraform module to create Lambda resource on AWS for monitor different websites.
-
-- source: `clouddrove/lambda-site-monitor/aws`
-- version: `1.0.2`
-- repository: https://github.com/clouddrove/terraform-aws-lambda-site-monitor
-
 ### clouddrove/mysql/aws
 
 Terraform module to create a MySQL on AWS.
@@ -402,6 +394,14 @@ Terraform module to create a MySQL on AWS.
 - source: `clouddrove/mysql/aws`
 - version: `1.3.4`
 - repository: https://github.com/clouddrove/terraform-aws-mysql
+
+### clouddrove/lambda-site-monitor/aws
+
+Terraform module to create Lambda resource on AWS for monitor different websites.
+
+- source: `clouddrove/lambda-site-monitor/aws`
+- version: `1.0.2`
+- repository: https://github.com/clouddrove/terraform-aws-lambda-site-monitor
 
 ### clouddrove/active-directory/aws
 
@@ -486,6 +486,14 @@ A Terraform module to create aws cost billing alarm resource on AWS with sns top
 - version: `1.0.3`
 - repository: https://github.com/clouddrove/terraform-aws-cost-billing-alarm
 
+### clouddrove/bastion/aws
+
+Terraform module for an SSM-only AWS bastion: no SSH key, no public IP, no inbound rules. Composed from published CloudDrove modules.
+
+- source: `clouddrove/bastion/aws`
+- version: `1.0.1`
+- repository: https://github.com/clouddrove/terraform-aws-bastion
+
 ### clouddrove/iam/aws
 
 Terraform module which creates IAM resources on AWS
@@ -506,14 +514,6 @@ Terraform module which creates IAM resources on AWS
   - `clouddrove/iam/aws//modules/iam-policy`
   - `clouddrove/iam/aws//modules/iam-read-only-policy`
   - `clouddrove/iam/aws//modules/iam-user`
-
-### clouddrove/bastion/aws
-
-Terraform module for an SSM-only AWS bastion: no SSH key, no public IP, no inbound rules. Composed from published CloudDrove modules.
-
-- source: `clouddrove/bastion/aws`
-- version: `1.0.1`
-- repository: https://github.com/clouddrove/terraform-aws-bastion
 
 ### clouddrove/cloudwatch-synthetics/aws
 
@@ -735,14 +735,6 @@ About This terraform module is designed to create Azure Log Analytics resources.
 - version: `2.1.1`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-log-analytics
 
-### terraform-az-modules/private-dns/azurerm
-
-A Terraform module to provision and manage Azure Private DNS Zones for supported PaaS services such as Azure Container Registry (ACR), Key Vault, MySQL Flexible Server, and others.
-
-- source: `terraform-az-modules/private-dns/azurerm`
-- version: `1.0.8`
-- repository: https://github.com/terraform-az-modules/terraform-azurerm-private-dns
-
 ### terraform-az-modules/key-vault/azurerm
 
 Terraform module to create key-vault resource on AZURE. Azure Key Vault is a cloud service provided by Microsoft Azure that allows you to securely store and manage cryptographic keys, secrets, certificates, and other sensitive information.
@@ -750,6 +742,14 @@ Terraform module to create key-vault resource on AZURE. Azure Key Vault is a clo
 - source: `terraform-az-modules/key-vault/azurerm`
 - version: `3.2.1`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-key-vault
+
+### terraform-az-modules/private-dns/azurerm
+
+A Terraform module to provision and manage Azure Private DNS Zones for supported PaaS services such as Azure Container Registry (ACR), Key Vault, MySQL Flexible Server, and others.
+
+- source: `terraform-az-modules/private-dns/azurerm`
+- version: `1.0.8`
+- repository: https://github.com/terraform-az-modules/terraform-azurerm-private-dns
 
 ### terraform-az-modules/nsg/azurerm
 
@@ -841,14 +841,6 @@ This terraform module is designed to create Azure VPN resources. Azure VPN Gatew
 - version: `2.0.0`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-vpn
 
-### terraform-az-modules/dns/azurerm
-
-Terraform module to create dns resource on AZURE. Azure DNS is a domain name system. it allows to host your DNS domains and manage DNS records within the Azure cloud environment.
-
-- source: `terraform-az-modules/dns/azurerm`
-- version: `1.0.1`
-- repository: https://github.com/terraform-az-modules/terraform-azurerm-dns
-
 ### terraform-az-modules/communication-service/azurerm
 
 About Terraform module to create data factory resource on AZURE. Azure Data Factory is a cloud-based data integration service provided by Microsoft Azure.
@@ -856,6 +848,14 @@ About Terraform module to create data factory resource on AZURE. Azure Data Fact
 - source: `terraform-az-modules/communication-service/azurerm`
 - version: `2.0.1`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-communication-service
+
+### terraform-az-modules/dns/azurerm
+
+Terraform module to create dns resource on AZURE. Azure DNS is a domain name system. it allows to host your DNS domains and manage DNS records within the Azure cloud environment.
+
+- source: `terraform-az-modules/dns/azurerm`
+- version: `1.0.1`
+- repository: https://github.com/terraform-az-modules/terraform-azurerm-dns
 
 ### terraform-az-modules/redis-cache/azurerm
 
@@ -953,14 +953,6 @@ Terraform module for static-web-app
 - version: `1.0.0`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-static-web-app
 
-### terraform-az-modules/databricks/azurerm
-
-This terraform module is designed to create Azure Databricks resources. Azure Databricks is a fully managed first-party service that enables an open data lakehouse in Azure.
-
-- source: `terraform-az-modules/databricks/azurerm`
-- version: `1.0.6`
-- repository: https://github.com/terraform-az-modules/terraform-azurerm-databricks
-
 ### terraform-az-modules/flexible-mysql/azurerm
 
 Terraform module to create flexible-MySQL resource on AZURE. Azure offers a managed MySQL database service called Azure Database for MySQL, which provides a flexible and scalable solution for hosting MySQL-based applications in the cloud.
@@ -968,6 +960,14 @@ Terraform module to create flexible-MySQL resource on AZURE. Azure offers a mana
 - source: `terraform-az-modules/flexible-mysql/azurerm`
 - version: `1.0.1`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-flexible-mysql
+
+### terraform-az-modules/databricks/azurerm
+
+This terraform module is designed to create Azure Databricks resources. Azure Databricks is a fully managed first-party service that enables an open data lakehouse in Azure.
+
+- source: `terraform-az-modules/databricks/azurerm`
+- version: `1.0.6`
+- repository: https://github.com/terraform-az-modules/terraform-azurerm-databricks
 
 ### terraform-az-modules/sql-managed-instance/azurerm
 
