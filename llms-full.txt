@@ -1,8 +1,8 @@
 # CloudDrove Terraform Modules (full index)
 
-> Every addressable Terraform module and submodule CloudDrove maintains: 162 modules and 99 submodules, 261 total. Each line is a usable Terraform `source` value.
+> Every addressable Terraform module and submodule CloudDrove maintains: 163 modules and 99 submodules, 262 total. Each line is a usable Terraform `source` value.
 
-Generated 2026-12-17T03:08:49Z.
+Generated 2026-12-18T03:09:13Z.
 
 ## Usage
 
@@ -94,7 +94,7 @@ Terraform module to create Elasticache Cluster and replica for Redis and Memcach
 Terraform module to create default S3 bucket with logging and encryption type specific features.
 
 - source: `clouddrove/s3/aws`
-- version: `2.0.1`
+- version: `2.0.2`
 - repository: https://github.com/clouddrove/terraform-aws-s3
 
 ### clouddrove/ses/aws
@@ -302,7 +302,7 @@ Terraform module to create Iam user resource on AWS.
 Terraform module provisions CloudFront CDN resource on AWS.
 
 - source: `clouddrove/cloudfront/aws`
-- version: `1.2.0`
+- version: `1.2.1`
 - repository: https://github.com/clouddrove/terraform-aws-cloudfront
 
 ### clouddrove/security-hub/aws
@@ -531,14 +531,6 @@ This module provides an easy way to set up Athena queries, The module can set up
 - version: `1.0.1`
 - repository: https://github.com/clouddrove/terraform-aws-athena
 
-### clouddrove/amplify/aws
-
-Terraform module to provision AWS Amplify apps, backend environments, branches, domain associations, and webhooks.
-
-- source: `clouddrove/amplify/aws`
-- version: `1.4.2`
-- repository: https://github.com/clouddrove/terraform-aws-amplify
-
 ### clouddrove/workspace/aws
 
 Terraform module to create workspace resources on AWS for manage betterly.
@@ -546,6 +538,14 @@ Terraform module to create workspace resources on AWS for manage betterly.
 - source: `clouddrove/workspace/aws`
 - version: `1.0.2`
 - repository: https://github.com/clouddrove/terraform-aws-workspace
+
+### clouddrove/amplify/aws
+
+Terraform module to provision AWS Amplify apps, backend environments, branches, domain associations, and webhooks.
+
+- source: `clouddrove/amplify/aws`
+- version: `1.4.2`
+- repository: https://github.com/clouddrove/terraform-aws-amplify
 
 ### clouddrove/lifecycle-manager/aws
 
@@ -905,14 +905,6 @@ This terraform module is designed to create Azure Service Bus resources. Azure S
 - version: `2.0.0`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-service-bus
 
-### terraform-az-modules/data-factory/azurerm
-
-This Terraform module is used to create Azure data factory on AZURE.  Azure Data Factory (ADF) is a fully managed, serverless cloud ETL and data integration service used to create, schedule, and orchestrate complex data workflows.
-
-- source: `terraform-az-modules/data-factory/azurerm`
-- version: `3.1.0`
-- repository: https://github.com/terraform-az-modules/terraform-azurerm-data-factory
-
 ### terraform-az-modules/mssql-db/azurerm
 
 This terraform module is designed to create Azure mssql database resources. Azure SQL Database is a fully managed relational database-as-a-service (PaaS) built on the Microsoft SQL Server engine. It is designed to handle core database management functions—such as patching, backups, and monitoring—automatically,.
@@ -920,6 +912,14 @@ This terraform module is designed to create Azure mssql database resources. Azur
 - source: `terraform-az-modules/mssql-db/azurerm`
 - version: `2.1.0`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-mssql-db
+
+### terraform-az-modules/data-factory/azurerm
+
+This Terraform module is used to create Azure data factory on AZURE.  Azure Data Factory (ADF) is a fully managed, serverless cloud ETL and data integration service used to create, schedule, and orchestrate complex data workflows.
+
+- source: `terraform-az-modules/data-factory/azurerm`
+- version: `3.1.0`
+- repository: https://github.com/terraform-az-modules/terraform-azurerm-data-factory
 
 ### terraform-az-modules/managed-devops-pool/azurerm
 
@@ -945,14 +945,6 @@ About This terraform module is designed to create Azure Databricks resources. Az
 - version: `2.1.0`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-app-service
 
-### terraform-az-modules/static-web-app/azurerm
-
-Terraform module for static-web-app
-
-- source: `terraform-az-modules/static-web-app/azurerm`
-- version: `1.0.0`
-- repository: https://github.com/terraform-az-modules/terraform-azurerm-static-web-app
-
 ### terraform-az-modules/flexible-mysql/azurerm
 
 Terraform module to create flexible-MySQL resource on AZURE. Azure offers a managed MySQL database service called Azure Database for MySQL, which provides a flexible and scalable solution for hosting MySQL-based applications in the cloud.
@@ -960,6 +952,14 @@ Terraform module to create flexible-MySQL resource on AZURE. Azure offers a mana
 - source: `terraform-az-modules/flexible-mysql/azurerm`
 - version: `1.0.1`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-flexible-mysql
+
+### terraform-az-modules/static-web-app/azurerm
+
+Terraform module for static-web-app
+
+- source: `terraform-az-modules/static-web-app/azurerm`
+- version: `1.0.0`
+- repository: https://github.com/terraform-az-modules/terraform-azurerm-static-web-app
 
 ### terraform-az-modules/databricks/azurerm
 
@@ -1080,6 +1080,14 @@ Terraform module for diagnostic-settings
 - source: `git::https://github.com/terraform-az-modules/terraform-azurerm-diagnostic-settings.git` (not yet on the Terraform Registry)
 - version: `unreleased`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-diagnostic-settings
+
+### terraform-az-modules/managed-identity/azurerm
+
+Terraform module for managed-identity
+
+- source: `git::https://github.com/terraform-az-modules/terraform-azurerm-managed-identity.git` (not yet on the Terraform Registry)
+- version: `unreleased`
+- repository: https://github.com/terraform-az-modules/terraform-azurerm-managed-identity
 
 ## Google Cloud (terraform-gcloud-modules)
 

@@ -1,10 +1,10 @@
 # CloudDrove Terraform Modules
 
-> 162 open source Terraform modules and 99 submodules maintained by CloudDrove across 6 clouds (AWS, Azure, Google Cloud, DigitalOcean, Hetzner Cloud, Cloudflare). All are published on the Terraform Registry and usable by anyone.
+> 163 open source Terraform modules and 99 submodules maintained by CloudDrove across 6 clouds (AWS, Azure, Google Cloud, DigitalOcean, Hetzner Cloud, Cloudflare). All are published on the Terraform Registry and usable by anyone.
 
 Modules are addressed as `<namespace>/<name>/<provider>`. Submodules use the double slash form `<namespace>/<name>/<provider>//modules/<submodule>`.
 
-Generated 2026-12-17T03:08:49Z.
+Generated 2026-12-18T03:09:13Z.
 
 ## Catalog
 
@@ -76,8 +76,8 @@ Generated 2026-12-17T03:08:49Z.
 - [clouddrove/iam/aws](https://registry.terraform.io/modules/clouddrove/iam/aws): Terraform module which creates IAM resources on AWS (12 submodules)
 - [clouddrove/cloudwatch-synthetics/aws](https://registry.terraform.io/modules/clouddrove/cloudwatch-synthetics/aws): CloudWatch Synthetic Canaries are scripts that monitor your endpoints and APIs from the outside-in. Canaries help you check the availability and latency of your web services
 - [clouddrove/athena/aws](https://registry.terraform.io/modules/clouddrove/athena/aws): This module provides an easy way to set up Athena queries, The module can set up Athena database and table from an input S3 bucket and create-table SQL script.
-- [clouddrove/amplify/aws](https://registry.terraform.io/modules/clouddrove/amplify/aws): Terraform module to provision AWS Amplify apps, backend environments, branches, domain associations, and webhooks.
 - [clouddrove/workspace/aws](https://registry.terraform.io/modules/clouddrove/workspace/aws): Terraform module to create workspace resources on AWS for manage betterly.
+- [clouddrove/amplify/aws](https://registry.terraform.io/modules/clouddrove/amplify/aws): Terraform module to provision AWS Amplify apps, backend environments, branches, domain associations, and webhooks.
 - [clouddrove/lifecycle-manager/aws](https://registry.terraform.io/modules/clouddrove/lifecycle-manager/aws): This terraform module is used to Provide a Data Lifecycle Manager (DLM) lifecycle policy for managing snapshots.
 - [clouddrove/ecs/aws](https://registry.terraform.io/modules/clouddrove/ecs/aws): Terraform module to create ECS on AWS. (4 submodules)
 - [clouddrove/msk/aws](https://registry.terraform.io/modules/clouddrove/msk/aws): Terraform module to create kafka resource on AWS. AWS MSK (Managed Streaming for Apache Kafka) is a fully managed service that simplifies the deployment, management, and operation of Apache Kafka clusters. Apache Kafka is an open-source distributed streaming platform used for building real-time streaming data p
@@ -124,13 +124,13 @@ Generated 2026-12-17T03:08:49Z.
 - [terraform-az-modules/load-balancer/azurerm](https://registry.terraform.io/modules/terraform-az-modules/load-balancer/azurerm): This terraform module is designed to create Azure network load balancer resources.  Azure Load Balancer is a high-performance, low-latency Layer 4 (TCP/UDP) traffic management service that distributes incoming traffic across backend VM instances to ensure high availability and scalability.
 - [terraform-az-modules/sentinel/azurerm](https://registry.terraform.io/modules/terraform-az-modules/sentinel/azurerm): This Terraform module is used to create azure sentinel resource on AZURE.  Microsoft Sentinel (formerly Azure Sentinel) is a cloud-native, AI-driven SIEM (Security Information and Event Management) and SOAR (Security Orchestration, Automation, and Response) solution.
 - [terraform-az-modules/service-bus/azurerm](https://registry.terraform.io/modules/terraform-az-modules/service-bus/azurerm): This terraform module is designed to create Azure Service Bus resources. Azure Service Bus is a fully managed enterprise message broker with message queues and publish-subscribe topics (in a namespace).
-- [terraform-az-modules/data-factory/azurerm](https://registry.terraform.io/modules/terraform-az-modules/data-factory/azurerm): This Terraform module is used to create Azure data factory on AZURE.  Azure Data Factory (ADF) is a fully managed, serverless cloud ETL and data integration service used to create, schedule, and orchestrate complex data workflows.
 - [terraform-az-modules/mssql-db/azurerm](https://registry.terraform.io/modules/terraform-az-modules/mssql-db/azurerm): This terraform module is designed to create Azure mssql database resources. Azure SQL Database is a fully managed relational database-as-a-service (PaaS) built on the Microsoft SQL Server engine. It is designed to handle core database management functions—such as patching, backups, and monitoring—automatically,.
+- [terraform-az-modules/data-factory/azurerm](https://registry.terraform.io/modules/terraform-az-modules/data-factory/azurerm): This Terraform module is used to create Azure data factory on AZURE.  Azure Data Factory (ADF) is a fully managed, serverless cloud ETL and data integration service used to create, schedule, and orchestrate complex data workflows.
 - [terraform-az-modules/managed-devops-pool/azurerm](https://registry.terraform.io/modules/terraform-az-modules/managed-devops-pool/azurerm): This Terraform module is used to create Azure Devops Managed devops pool on AZURE.  Azure Managed DevOps Pools is a fully managed cloud service that hosts virtual machines (VMs) or containers to power CI/CD pipeline agents for platforms like Azure DevOps.
 - [terraform-az-modules/service-principle/azurerm](https://registry.terraform.io/modules/terraform-az-modules/service-principle/azurerm): Terraform module for service-principle
 - [terraform-az-modules/app-service/azurerm](https://registry.terraform.io/modules/terraform-az-modules/app-service/azurerm): About This terraform module is designed to create Azure Databricks resources. Azure App Service is an HTTP-based service for hosting web applications, REST APIs, and mobile back ends. You can develop in your favorite language, be it . NET, . NET Core, Java, Ruby, Node
-- [terraform-az-modules/static-web-app/azurerm](https://registry.terraform.io/modules/terraform-az-modules/static-web-app/azurerm): Terraform module for static-web-app
 - [terraform-az-modules/flexible-mysql/azurerm](https://registry.terraform.io/modules/terraform-az-modules/flexible-mysql/azurerm): Terraform module to create flexible-MySQL resource on AZURE. Azure offers a managed MySQL database service called Azure Database for MySQL, which provides a flexible and scalable solution for hosting MySQL-based applications in the cloud.
+- [terraform-az-modules/static-web-app/azurerm](https://registry.terraform.io/modules/terraform-az-modules/static-web-app/azurerm): Terraform module for static-web-app
 - [terraform-az-modules/databricks/azurerm](https://registry.terraform.io/modules/terraform-az-modules/databricks/azurerm): This terraform module is designed to create Azure Databricks resources. Azure Databricks is a fully managed first-party service that enables an open data lakehouse in Azure.
 - [terraform-az-modules/sql-managed-instance/azurerm](https://registry.terraform.io/modules/terraform-az-modules/sql-managed-instance/azurerm): Terraform module to create Sql managed instance resources . Azure SQL Managed Instance is a Platform-as-a-Service (PaaS) offering that provides near 100% compatibility with the SQL Server Enterprise Edition, designed for easy "lift-and-shift" migration of on-premises SQL Server apps to the cloud with minimal changes.
 - [terraform-az-modules/vmss-agent/azurerm](https://registry.terraform.io/modules/terraform-az-modules/vmss-agent/azurerm): Resource to create  Azure vmss agent for Azure devops . A "Terraform VMSS agent" refers to a self-hosted agent for a CI/CD platform (like Azure DevOps) that is deployed and managed within an Azure Virtual Machine Scale Set (VMSS) using Terraform.
@@ -146,6 +146,7 @@ Generated 2026-12-17T03:08:49Z.
 - [terraform-azurerm-api-management](https://github.com/terraform-az-modules/terraform-azurerm-api-management): Terraform module for api-management [not yet on the Terraform Registry]
 - [terraform-azurerm-automation-account](https://github.com/terraform-az-modules/terraform-azurerm-automation-account): Terraform module for automation-account [not yet on the Terraform Registry]
 - [terraform-azurerm-diagnostic-settings](https://github.com/terraform-az-modules/terraform-azurerm-diagnostic-settings): Terraform module for diagnostic-settings [not yet on the Terraform Registry]
+- [terraform-azurerm-managed-identity](https://github.com/terraform-az-modules/terraform-azurerm-managed-identity): Terraform module for managed-identity [not yet on the Terraform Registry]
 
 ## Google Cloud
 
