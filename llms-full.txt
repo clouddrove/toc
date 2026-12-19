@@ -2,7 +2,7 @@
 
 > Every addressable Terraform module and submodule CloudDrove maintains: 163 modules and 99 submodules, 262 total. Each line is a usable Terraform `source` value.
 
-Generated 2026-12-18T03:09:13Z.
+Generated 2026-12-19T03:08:46Z.
 
 ## Usage
 
@@ -126,7 +126,7 @@ Terraform module is used to setup SNS service to manage notifications on applica
 Terraform module to create an EC2 resource on AWS with Elastic IP Addresses and Elastic Block Store.
 
 - source: `clouddrove/ec2/aws`
-- version: `2.1.0`
+- version: `2.1.1`
 - repository: https://github.com/clouddrove/terraform-aws-ec2
 
 ### clouddrove/acm/aws
@@ -214,7 +214,7 @@ This terraform module is used for create dynamodb resources in AWS.
 Terraform module to create Secret Manager resource on AWS for manage our secret variables.
 
 - source: `clouddrove/secrets-manager/aws`
-- version: `2.0.1`
+- version: `2.0.3`
 - repository: https://github.com/clouddrove/terraform-aws-secrets-manager
 
 ### clouddrove/cognito/aws
@@ -702,7 +702,7 @@ Terraform modules to create the tags for the Azure resources.
 
 ### terraform-az-modules/resource-group/azurerm
 
-Terraform module to create Resource Group resource on Azure . Terraform module to create Virtual Network resource on Azure . Virtual Network (VNet) is the fundamental building block for creating a private network within the Azure cloud.
+This Terraform module is used to create Azure Resource Group resources on AZURE. An Azure Resource Group is a logical container that holds related Azure resources so they can be deployed, managed, tagged, secured with locks and deleted together.
 
 - source: `terraform-az-modules/resource-group/azurerm`
 - version: `1.0.4`
@@ -955,7 +955,7 @@ Terraform module to create flexible-MySQL resource on AZURE. Azure offers a mana
 
 ### terraform-az-modules/static-web-app/azurerm
 
-Terraform module for static-web-app
+This Terraform module is used to create Azure Static Web App resources on AZURE. Azure Static Web Apps is a fully managed service that automatically builds and deploys full-stack web apps from a code repository, with global content distribution, integrated APIs and private endpoint support.
 
 - source: `terraform-az-modules/static-web-app/azurerm`
 - version: `1.0.0`
@@ -969,14 +969,6 @@ This terraform module is designed to create Azure Databricks resources. Azure Da
 - version: `1.0.6`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-databricks
 
-### terraform-az-modules/sql-managed-instance/azurerm
-
-Terraform module to create Sql managed instance resources . Azure SQL Managed Instance is a Platform-as-a-Service (PaaS) offering that provides near 100% compatibility with the SQL Server Enterprise Edition, designed for easy "lift-and-shift" migration of on-premises SQL Server apps to the cloud with minimal changes.
-
-- source: `terraform-az-modules/sql-managed-instance/azurerm`
-- version: `3.0.1`
-- repository: https://github.com/terraform-az-modules/terraform-azurerm-sql-managed-instance
-
 ### terraform-az-modules/vmss-agent/azurerm
 
 Resource to create  Azure vmss agent for Azure devops . A "Terraform VMSS agent" refers to a self-hosted agent for a CI/CD platform (like Azure DevOps) that is deployed and managed within an Azure Virtual Machine Scale Set (VMSS) using Terraform.
@@ -984,6 +976,14 @@ Resource to create  Azure vmss agent for Azure devops . A "Terraform VMSS agent"
 - source: `terraform-az-modules/vmss-agent/azurerm`
 - version: `1.1.0`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-vmss-agent
+
+### terraform-az-modules/sql-managed-instance/azurerm
+
+Terraform module to create Sql managed instance resources . Azure SQL Managed Instance is a Platform-as-a-Service (PaaS) offering that provides near 100% compatibility with the SQL Server Enterprise Edition, designed for easy "lift-and-shift" migration of on-premises SQL Server apps to the cloud with minimal changes.
+
+- source: `terraform-az-modules/sql-managed-instance/azurerm`
+- version: `3.0.1`
+- repository: https://github.com/terraform-az-modules/terraform-azurerm-sql-managed-instance
 
 ### terraform-az-modules/virtual-wan/azurerm
 
@@ -1035,7 +1035,7 @@ Terraform module for logic-app
 
 ### terraform-az-modules/bastion/azurerm
 
-Terraform module for bastion
+This Terraform module is used to create Azure Bastion resources on AZURE. Azure Bastion is a fully managed PaaS service that provides secure RDP and SSH access to virtual machines directly from the Azure portal over TLS, without exposing public IP addresses on the VMs.
 
 - source: `terraform-az-modules/bastion/azurerm`
 - version: `1.1.3`
@@ -1051,7 +1051,7 @@ Terraform module for azure-relay
 
 ### terraform-az-modules/alerting/azurerm
 
-Terraform module for alerting
+This Terraform module is used to create Azure Monitor alerting resources on AZURE. It manages action groups, metric alerts, activity log alerts, smart detector alerts and alert processing rules, so teams are notified when Azure resources breach thresholds or change state.
 
 - source: `git::https://github.com/terraform-az-modules/terraform-azurerm-alerting.git` (not yet on the Terraform Registry)
 - version: `unreleased`
@@ -1059,7 +1059,7 @@ Terraform module for alerting
 
 ### terraform-az-modules/api-management/azurerm
 
-Terraform module for api-management
+This Terraform module is used to create Azure API Management resources on AZURE. Azure API Management is a fully managed service to publish, secure, transform, monitor and manage APIs, with a gateway, developer portal, products, subscriptions and private networking support.
 
 - source: `git::https://github.com/terraform-az-modules/terraform-azurerm-api-management.git` (not yet on the Terraform Registry)
 - version: `unreleased`
@@ -1067,7 +1067,7 @@ Terraform module for api-management
 
 ### terraform-az-modules/automation-account/azurerm
 
-Terraform module for automation-account
+This Terraform module is used to create Azure Automation Account resources on AZURE. Azure Automation is a cloud-based automation service for process automation, configuration management and update management, using runbooks, schedules, webhooks and variables across Azure and hybrid environments.
 
 - source: `git::https://github.com/terraform-az-modules/terraform-azurerm-automation-account.git` (not yet on the Terraform Registry)
 - version: `unreleased`
@@ -1083,7 +1083,7 @@ Terraform module for diagnostic-settings
 
 ### terraform-az-modules/managed-identity/azurerm
 
-Terraform module for managed-identity
+This Terraform module is used to create Azure User Assigned Managed Identity resources on AZURE. Azure Managed Identity gives applications an automatically managed identity in Microsoft Entra ID to authenticate to Azure services without storing credentials, with support for federated credentials, custom roles and role assignments.
 
 - source: `git::https://github.com/terraform-az-modules/terraform-azurerm-managed-identity.git` (not yet on the Terraform Registry)
 - version: `unreleased`
