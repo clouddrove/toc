@@ -2,7 +2,7 @@
 
 > Every addressable Terraform module and submodule CloudDrove maintains: 163 modules and 99 submodules, 262 total. Each line is a usable Terraform `source` value.
 
-Generated 2026-12-19T03:08:46Z.
+Generated 2026-12-20T03:09:24Z.
 
 ## Usage
 
@@ -126,7 +126,7 @@ Terraform module is used to setup SNS service to manage notifications on applica
 Terraform module to create an EC2 resource on AWS with Elastic IP Addresses and Elastic Block Store.
 
 - source: `clouddrove/ec2/aws`
-- version: `2.1.1`
+- version: `2.1.0`
 - repository: https://github.com/clouddrove/terraform-aws-ec2
 
 ### clouddrove/acm/aws
@@ -478,14 +478,6 @@ terraform-aws-documentdb
 - version: `1.0.2`
 - repository: https://github.com/clouddrove/terraform-aws-documentdb
 
-### clouddrove/cost-billing-alarm/aws
-
-A Terraform module to create aws cost billing alarm resource on AWS with sns topic.
-
-- source: `clouddrove/cost-billing-alarm/aws`
-- version: `1.0.3`
-- repository: https://github.com/clouddrove/terraform-aws-cost-billing-alarm
-
 ### clouddrove/bastion/aws
 
 Terraform module for an SSM-only AWS bastion: no SSH key, no public IP, no inbound rules. Composed from published CloudDrove modules.
@@ -493,6 +485,14 @@ Terraform module for an SSM-only AWS bastion: no SSH key, no public IP, no inbou
 - source: `clouddrove/bastion/aws`
 - version: `1.0.1`
 - repository: https://github.com/clouddrove/terraform-aws-bastion
+
+### clouddrove/cost-billing-alarm/aws
+
+A Terraform module to create aws cost billing alarm resource on AWS with sns topic.
+
+- source: `clouddrove/cost-billing-alarm/aws`
+- version: `1.0.3`
+- repository: https://github.com/clouddrove/terraform-aws-cost-billing-alarm
 
 ### clouddrove/iam/aws
 
@@ -945,14 +945,6 @@ About This terraform module is designed to create Azure Databricks resources. Az
 - version: `2.1.0`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-app-service
 
-### terraform-az-modules/flexible-mysql/azurerm
-
-Terraform module to create flexible-MySQL resource on AZURE. Azure offers a managed MySQL database service called Azure Database for MySQL, which provides a flexible and scalable solution for hosting MySQL-based applications in the cloud.
-
-- source: `terraform-az-modules/flexible-mysql/azurerm`
-- version: `1.0.1`
-- repository: https://github.com/terraform-az-modules/terraform-azurerm-flexible-mysql
-
 ### terraform-az-modules/static-web-app/azurerm
 
 This Terraform module is used to create Azure Static Web App resources on AZURE. Azure Static Web Apps is a fully managed service that automatically builds and deploys full-stack web apps from a code repository, with global content distribution, integrated APIs and private endpoint support.
@@ -960,6 +952,14 @@ This Terraform module is used to create Azure Static Web App resources on AZURE.
 - source: `terraform-az-modules/static-web-app/azurerm`
 - version: `1.0.0`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-static-web-app
+
+### terraform-az-modules/flexible-mysql/azurerm
+
+Terraform module to create flexible-MySQL resource on AZURE. Azure offers a managed MySQL database service called Azure Database for MySQL, which provides a flexible and scalable solution for hosting MySQL-based applications in the cloud.
+
+- source: `terraform-az-modules/flexible-mysql/azurerm`
+- version: `1.0.1`
+- repository: https://github.com/terraform-az-modules/terraform-azurerm-flexible-mysql
 
 ### terraform-az-modules/databricks/azurerm
 
@@ -969,14 +969,6 @@ This terraform module is designed to create Azure Databricks resources. Azure Da
 - version: `1.0.6`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-databricks
 
-### terraform-az-modules/vmss-agent/azurerm
-
-Resource to create  Azure vmss agent for Azure devops . A "Terraform VMSS agent" refers to a self-hosted agent for a CI/CD platform (like Azure DevOps) that is deployed and managed within an Azure Virtual Machine Scale Set (VMSS) using Terraform.
-
-- source: `terraform-az-modules/vmss-agent/azurerm`
-- version: `1.1.0`
-- repository: https://github.com/terraform-az-modules/terraform-azurerm-vmss-agent
-
 ### terraform-az-modules/sql-managed-instance/azurerm
 
 Terraform module to create Sql managed instance resources . Azure SQL Managed Instance is a Platform-as-a-Service (PaaS) offering that provides near 100% compatibility with the SQL Server Enterprise Edition, designed for easy "lift-and-shift" migration of on-premises SQL Server apps to the cloud with minimal changes.
@@ -984,6 +976,14 @@ Terraform module to create Sql managed instance resources . Azure SQL Managed In
 - source: `terraform-az-modules/sql-managed-instance/azurerm`
 - version: `3.0.1`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-sql-managed-instance
+
+### terraform-az-modules/vmss-agent/azurerm
+
+Resource to create  Azure vmss agent for Azure devops . A "Terraform VMSS agent" refers to a self-hosted agent for a CI/CD platform (like Azure DevOps) that is deployed and managed within an Azure Virtual Machine Scale Set (VMSS) using Terraform.
+
+- source: `terraform-az-modules/vmss-agent/azurerm`
+- version: `1.1.0`
+- repository: https://github.com/terraform-az-modules/terraform-azurerm-vmss-agent
 
 ### terraform-az-modules/virtual-wan/azurerm
 
