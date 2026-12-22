@@ -2,7 +2,7 @@
 
 > Every addressable Terraform module and submodule CloudDrove maintains: 163 modules and 99 submodules, 262 total. Each line is a usable Terraform `source` value.
 
-Generated 2026-12-21T03:10:33Z.
+Generated 2026-12-22T03:08:51Z.
 
 ## Usage
 
@@ -193,14 +193,6 @@ Terraform module to create an Elasticsearch resource on AWS.
 - version: `1.0.2`
 - repository: https://github.com/clouddrove/terraform-aws-elasticsearch
 
-### clouddrove/keypair/aws
-
-Terraform module for generating or importing an SSH public key file into AWS.
-
-- source: `clouddrove/keypair/aws`
-- version: `1.3.4`
-- repository: https://github.com/clouddrove/terraform-aws-keypair
-
 ### clouddrove/dynamodb/aws
 
 This terraform module is used for create dynamodb resources in AWS.
@@ -208,6 +200,14 @@ This terraform module is used for create dynamodb resources in AWS.
 - source: `clouddrove/dynamodb/aws`
 - version: `1.1.0`
 - repository: https://github.com/clouddrove/terraform-aws-dynamodb
+
+### clouddrove/keypair/aws
+
+Terraform module for generating or importing an SSH public key file into AWS.
+
+- source: `clouddrove/keypair/aws`
+- version: `1.3.4`
+- repository: https://github.com/clouddrove/terraform-aws-keypair
 
 ### clouddrove/secrets-manager/aws
 
@@ -486,14 +486,6 @@ Terraform module for an SSM-only AWS bastion: no SSH key, no public IP, no inbou
 - version: `1.0.1`
 - repository: https://github.com/clouddrove/terraform-aws-bastion
 
-### clouddrove/cost-billing-alarm/aws
-
-A Terraform module to create aws cost billing alarm resource on AWS with sns topic.
-
-- source: `clouddrove/cost-billing-alarm/aws`
-- version: `1.0.3`
-- repository: https://github.com/clouddrove/terraform-aws-cost-billing-alarm
-
 ### clouddrove/iam/aws
 
 Terraform module which creates IAM resources on AWS
@@ -514,6 +506,14 @@ Terraform module which creates IAM resources on AWS
   - `clouddrove/iam/aws//modules/iam-policy`
   - `clouddrove/iam/aws//modules/iam-read-only-policy`
   - `clouddrove/iam/aws//modules/iam-user`
+
+### clouddrove/cost-billing-alarm/aws
+
+A Terraform module to create aws cost billing alarm resource on AWS with sns topic.
+
+- source: `clouddrove/cost-billing-alarm/aws`
+- version: `1.0.3`
+- repository: https://github.com/clouddrove/terraform-aws-cost-billing-alarm
 
 ### clouddrove/cloudwatch-synthetics/aws
 
@@ -616,14 +616,6 @@ A Terraform module to create karpenter resource on AWS.
 - version: `1.0.2`
 - repository: https://github.com/clouddrove/terraform-aws-karpenter
 
-### clouddrove/global-accelerator/aws
-
-This terraform module create a aws Global Accelerator resources in AWS. AWS Global Accelerator is a networking service that helps you improve the availability, performance, and security of your public applications.
-
-- source: `clouddrove/global-accelerator/aws`
-- version: `1.4.1`
-- repository: https://github.com/clouddrove/terraform-aws-global-accelerator
-
 ### clouddrove/mq/aws
 
 Terraform module for provisioning an AmazonMQ broker instance.
@@ -631,6 +623,14 @@ Terraform module for provisioning an AmazonMQ broker instance.
 - source: `clouddrove/mq/aws`
 - version: `0.0.3`
 - repository: https://github.com/clouddrove/terraform-aws-mq
+
+### clouddrove/global-accelerator/aws
+
+This terraform module create a aws Global Accelerator resources in AWS. AWS Global Accelerator is a networking service that helps you improve the availability, performance, and security of your public applications.
+
+- source: `clouddrove/global-accelerator/aws`
+- version: `1.4.1`
+- repository: https://github.com/clouddrove/terraform-aws-global-accelerator
 
 ### clouddrove/autoscaling/aws
 
@@ -849,14 +849,6 @@ About Terraform module to create data factory resource on AZURE. Azure Data Fact
 - version: `2.0.1`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-communication-service
 
-### terraform-az-modules/dns/azurerm
-
-Terraform module to create dns resource on AZURE. Azure DNS is a domain name system. it allows to host your DNS domains and manage DNS records within the Azure cloud environment.
-
-- source: `terraform-az-modules/dns/azurerm`
-- version: `1.0.1`
-- repository: https://github.com/terraform-az-modules/terraform-azurerm-dns
-
 ### terraform-az-modules/redis-cache/azurerm
 
 This Terraform module is used to create Azure Redis cache resource on AZURE.  Azure Cache for Redis is a fully managed, in-memory data store based on the Redis open-source software.
@@ -864,6 +856,14 @@ This Terraform module is used to create Azure Redis cache resource on AZURE.  Az
 - source: `terraform-az-modules/redis-cache/azurerm`
 - version: `2.1.0`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-redis-cache
+
+### terraform-az-modules/dns/azurerm
+
+Terraform module to create dns resource on AZURE. Azure DNS is a domain name system. it allows to host your DNS domains and manage DNS records within the Azure cloud environment.
+
+- source: `terraform-az-modules/dns/azurerm`
+- version: `1.0.1`
+- repository: https://github.com/terraform-az-modules/terraform-azurerm-dns
 
 ### terraform-az-modules/waf/azurerm
 
