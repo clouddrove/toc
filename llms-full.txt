@@ -2,7 +2,7 @@
 
 > Every addressable Terraform module and submodule CloudDrove maintains: 163 modules and 99 submodules, 262 total. Each line is a usable Terraform `source` value.
 
-Generated 2026-12-22T03:08:51Z.
+Generated 2026-12-23T03:09:06Z.
 
 ## Usage
 
@@ -209,14 +209,6 @@ Terraform module for generating or importing an SSH public key file into AWS.
 - version: `1.3.4`
 - repository: https://github.com/clouddrove/terraform-aws-keypair
 
-### clouddrove/secrets-manager/aws
-
-Terraform module to create Secret Manager resource on AWS for manage our secret variables.
-
-- source: `clouddrove/secrets-manager/aws`
-- version: `2.0.3`
-- repository: https://github.com/clouddrove/terraform-aws-secrets-manager
-
 ### clouddrove/cognito/aws
 
 Terraform module to create an Cognito resource on AWS.
@@ -224,6 +216,14 @@ Terraform module to create an Cognito resource on AWS.
 - source: `clouddrove/cognito/aws`
 - version: `1.0.2`
 - repository: https://github.com/clouddrove/terraform-aws-cognito
+
+### clouddrove/secrets-manager/aws
+
+Terraform module to create Secret Manager resource on AWS for manage our secret variables.
+
+- source: `clouddrove/secrets-manager/aws`
+- version: `2.0.3`
+- repository: https://github.com/clouddrove/terraform-aws-secrets-manager
 
 ### clouddrove/waf/aws
 
@@ -478,14 +478,6 @@ terraform-aws-documentdb
 - version: `1.0.2`
 - repository: https://github.com/clouddrove/terraform-aws-documentdb
 
-### clouddrove/bastion/aws
-
-Terraform module for an SSM-only AWS bastion: no SSH key, no public IP, no inbound rules. Composed from published CloudDrove modules.
-
-- source: `clouddrove/bastion/aws`
-- version: `1.0.1`
-- repository: https://github.com/clouddrove/terraform-aws-bastion
-
 ### clouddrove/iam/aws
 
 Terraform module which creates IAM resources on AWS
@@ -506,6 +498,14 @@ Terraform module which creates IAM resources on AWS
   - `clouddrove/iam/aws//modules/iam-policy`
   - `clouddrove/iam/aws//modules/iam-read-only-policy`
   - `clouddrove/iam/aws//modules/iam-user`
+
+### clouddrove/bastion/aws
+
+Terraform module for an SSM-only AWS bastion: no SSH key, no public IP, no inbound rules. Composed from published CloudDrove modules.
+
+- source: `clouddrove/bastion/aws`
+- version: `1.0.1`
+- repository: https://github.com/clouddrove/terraform-aws-bastion
 
 ### clouddrove/cost-billing-alarm/aws
 
@@ -977,14 +977,6 @@ Terraform module to create Sql managed instance resources . Azure SQL Managed In
 - version: `3.0.1`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-sql-managed-instance
 
-### terraform-az-modules/vmss-agent/azurerm
-
-Resource to create  Azure vmss agent for Azure devops . A "Terraform VMSS agent" refers to a self-hosted agent for a CI/CD platform (like Azure DevOps) that is deployed and managed within an Azure Virtual Machine Scale Set (VMSS) using Terraform.
-
-- source: `terraform-az-modules/vmss-agent/azurerm`
-- version: `1.1.0`
-- repository: https://github.com/terraform-az-modules/terraform-azurerm-vmss-agent
-
 ### terraform-az-modules/virtual-wan/azurerm
 
 Terraform module to create and manage Azure Virtual WAN, hubs, gateways, VPN sites and hub connections.
@@ -992,6 +984,14 @@ Terraform module to create and manage Azure Virtual WAN, hubs, gateways, VPN sit
 - source: `terraform-az-modules/virtual-wan/azurerm`
 - version: `1.0.1`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-virtual-wan
+
+### terraform-az-modules/vmss-agent/azurerm
+
+Resource to create  Azure vmss agent for Azure devops . A "Terraform VMSS agent" refers to a self-hosted agent for a CI/CD platform (like Azure DevOps) that is deployed and managed within an Azure Virtual Machine Scale Set (VMSS) using Terraform.
+
+- source: `terraform-az-modules/vmss-agent/azurerm`
+- version: `1.1.0`
+- repository: https://github.com/terraform-az-modules/terraform-azurerm-vmss-agent
 
 ### terraform-az-modules/eventhub/azurerm
 
@@ -1157,14 +1157,6 @@ Provides a DigitalOcean Droplet resource. This can be used to create, modify, an
 - version: `1.0.7`
 - repository: https://github.com/terraform-do-modules/terraform-digitalocean-droplet
 
-### terraform-do-modules/kubernetes/digitalocean
-
-Terraform module for creating a Kubernetes cluster on Digital Ocean.  DigitalOcean Kubernetes (DOKS) is a managed Kubernetes service that lets you deploy Kubernetes clusters without the complexities of handling the control plane and containerized infrastructure.
-
-- source: `terraform-do-modules/kubernetes/digitalocean`
-- version: `1.1.11`
-- repository: https://github.com/terraform-do-modules/terraform-digitalocean-kubernetes
-
 ### terraform-do-modules/container-registry/digitalocean
 
 Terraform module to create container registry. The DigitalOcean Container Registry (DOCR) is a private Docker image registry with additional tooling support that enables integration with your Docker environment and DigitalOcean Kubernetes clusters.
@@ -1172,6 +1164,14 @@ Terraform module to create container registry. The DigitalOcean Container Regist
 - source: `terraform-do-modules/container-registry/digitalocean`
 - version: `1.0.9`
 - repository: https://github.com/terraform-do-modules/terraform-digitalocean-container-registry
+
+### terraform-do-modules/kubernetes/digitalocean
+
+Terraform module for creating a Kubernetes cluster on Digital Ocean.  DigitalOcean Kubernetes (DOKS) is a managed Kubernetes service that lets you deploy Kubernetes clusters without the complexities of handling the control plane and containerized infrastructure.
+
+- source: `terraform-do-modules/kubernetes/digitalocean`
+- version: `1.1.11`
+- repository: https://github.com/terraform-do-modules/terraform-digitalocean-kubernetes
 
 ### terraform-do-modules/domain/digitalocean
 
