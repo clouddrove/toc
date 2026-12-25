@@ -2,7 +2,7 @@
 
 > Every addressable Terraform module and submodule CloudDrove maintains: 163 modules and 99 submodules, 262 total. Each line is a usable Terraform `source` value.
 
-Generated 2026-12-24T03:08:57Z.
+Generated 2026-12-25T03:09:10Z.
 
 ## Usage
 
@@ -126,7 +126,7 @@ Terraform module is used to setup SNS service to manage notifications on applica
 Terraform module to create an EC2 resource on AWS with Elastic IP Addresses and Elastic Block Store.
 
 - source: `clouddrove/ec2/aws`
-- version: `2.1.1`
+- version: `2.1.0`
 - repository: https://github.com/clouddrove/terraform-aws-ec2
 
 ### clouddrove/acm/aws
@@ -953,14 +953,6 @@ This Terraform module is used to create Azure Static Web App resources on AZURE.
 - version: `1.0.0`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-static-web-app
 
-### terraform-az-modules/flexible-mysql/azurerm
-
-Terraform module to create flexible-MySQL resource on AZURE. Azure offers a managed MySQL database service called Azure Database for MySQL, which provides a flexible and scalable solution for hosting MySQL-based applications in the cloud.
-
-- source: `terraform-az-modules/flexible-mysql/azurerm`
-- version: `1.0.1`
-- repository: https://github.com/terraform-az-modules/terraform-azurerm-flexible-mysql
-
 ### terraform-az-modules/databricks/azurerm
 
 This terraform module is designed to create Azure Databricks resources. Azure Databricks is a fully managed first-party service that enables an open data lakehouse in Azure.
@@ -968,6 +960,14 @@ This terraform module is designed to create Azure Databricks resources. Azure Da
 - source: `terraform-az-modules/databricks/azurerm`
 - version: `1.0.6`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-databricks
+
+### terraform-az-modules/flexible-mysql/azurerm
+
+Terraform module to create flexible-MySQL resource on AZURE. Azure offers a managed MySQL database service called Azure Database for MySQL, which provides a flexible and scalable solution for hosting MySQL-based applications in the cloud.
+
+- source: `terraform-az-modules/flexible-mysql/azurerm`
+- version: `1.0.1`
+- repository: https://github.com/terraform-az-modules/terraform-azurerm-flexible-mysql
 
 ### terraform-az-modules/vmss-agent/azurerm
 
