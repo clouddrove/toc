@@ -2,7 +2,7 @@
 
 > Every addressable Terraform module and submodule CloudDrove maintains: 163 modules and 99 submodules, 262 total. Each line is a usable Terraform `source` value.
 
-Generated 2026-12-25T03:09:10Z.
+Generated 2026-12-26T03:08:49Z.
 
 ## Usage
 
@@ -945,14 +945,6 @@ About This terraform module is designed to create Azure Databricks resources. Az
 - version: `2.1.0`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-app-service
 
-### terraform-az-modules/static-web-app/azurerm
-
-This Terraform module is used to create Azure Static Web App resources on AZURE. Azure Static Web Apps is a fully managed service that automatically builds and deploys full-stack web apps from a code repository, with global content distribution, integrated APIs and private endpoint support.
-
-- source: `terraform-az-modules/static-web-app/azurerm`
-- version: `1.0.0`
-- repository: https://github.com/terraform-az-modules/terraform-azurerm-static-web-app
-
 ### terraform-az-modules/databricks/azurerm
 
 This terraform module is designed to create Azure Databricks resources. Azure Databricks is a fully managed first-party service that enables an open data lakehouse in Azure.
@@ -960,6 +952,14 @@ This terraform module is designed to create Azure Databricks resources. Azure Da
 - source: `terraform-az-modules/databricks/azurerm`
 - version: `1.0.6`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-databricks
+
+### terraform-az-modules/static-web-app/azurerm
+
+This Terraform module is used to create Azure Static Web App resources on AZURE. Azure Static Web Apps is a fully managed service that automatically builds and deploys full-stack web apps from a code repository, with global content distribution, integrated APIs and private endpoint support.
+
+- source: `terraform-az-modules/static-web-app/azurerm`
+- version: `1.0.0`
+- repository: https://github.com/terraform-az-modules/terraform-azurerm-static-web-app
 
 ### terraform-az-modules/flexible-mysql/azurerm
 
