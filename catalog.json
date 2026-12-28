@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T03:09:41Z",
+  "generated_at": "2026-12-28T03:10:38Z",
   "clouds": [
     {
       "cloud": "AWS",
@@ -9,7 +9,7 @@
       "repo_prefix": "terraform-aws-",
       "module_count": 80,
       "submodule_count": 29,
-      "downloads": 4304564,
+      "downloads": 4310210,
       "modules": [
         {
           "repo": "terraform-aws-labels",
@@ -20,7 +20,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/labels/aws",
           "published": true,
           "version": "1.3.1",
-          "downloads": 2020976,
+          "downloads": 2023870,
           "stars": 42,
           "forks": 18,
           "topics": [
@@ -41,7 +41,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/kms/aws",
           "published": true,
           "version": "1.3.4",
-          "downloads": 834932,
+          "downloads": 835183,
           "stars": 21,
           "forks": 14,
           "topics": [
@@ -64,7 +64,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/iam-role/aws",
           "published": true,
           "version": "1.5.0",
-          "downloads": 105917,
+          "downloads": 106090,
           "stars": 11,
           "forks": 15,
           "topics": [
@@ -97,7 +97,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/api-gateway/aws",
           "published": true,
           "version": "1.6.1",
-          "downloads": 90180,
+          "downloads": 90233,
           "stars": 73,
           "forks": 71,
           "topics": [
@@ -119,7 +119,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/route53-record/aws",
           "published": true,
           "version": "1.0.2",
-          "downloads": 80134,
+          "downloads": 80143,
           "stars": 9,
           "forks": 11,
           "topics": [
@@ -143,7 +143,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/subnet/aws",
           "published": true,
           "version": "2.0.4",
-          "downloads": 78068,
+          "downloads": 78214,
           "stars": 42,
           "forks": 20,
           "topics": [
@@ -171,7 +171,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/vpc/aws",
           "published": true,
           "version": "2.0.5",
-          "downloads": 77597,
+          "downloads": 77747,
           "stars": 37,
           "forks": 23,
           "topics": [
@@ -195,7 +195,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/security-group/aws",
           "published": true,
           "version": "2.0.3",
-          "downloads": 65148,
+          "downloads": 65263,
           "stars": 23,
           "forks": 18,
           "topics": [
@@ -221,7 +221,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/elasticache/aws",
           "published": true,
           "version": "2.1.4",
-          "downloads": 62535,
+          "downloads": 62565,
           "stars": 46,
           "forks": 29,
           "topics": [
@@ -249,7 +249,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/s3/aws",
           "published": true,
           "version": "2.0.2",
-          "downloads": 58483,
+          "downloads": 58724,
           "stars": 34,
           "forks": 15,
           "topics": [
@@ -277,7 +277,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/ses/aws",
           "published": true,
           "version": "1.3.4",
-          "downloads": 50853,
+          "downloads": 50869,
           "stars": 28,
           "forks": 26,
           "topics": [
@@ -302,7 +302,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/cloudwatch-alarms/aws",
           "published": true,
           "version": "1.3.3",
-          "downloads": 45837,
+          "downloads": 45948,
           "stars": 44,
           "forks": 32,
           "topics": [
@@ -324,7 +324,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/sns/aws",
           "published": true,
           "version": "1.3.1",
-          "downloads": 34430,
+          "downloads": 34502,
           "stars": 19,
           "forks": 9,
           "topics": [
@@ -350,7 +350,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/ec2/aws",
           "published": true,
           "version": "2.1.1",
-          "downloads": 32325,
+          "downloads": 32352,
           "stars": 53,
           "forks": 41,
           "topics": [
@@ -370,7 +370,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/acm/aws",
           "published": true,
           "version": "1.4.3",
-          "downloads": 31119,
+          "downloads": 31178,
           "stars": 9,
           "forks": 14,
           "topics": [
@@ -396,7 +396,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/lambda/aws",
           "published": true,
           "version": "1.3.3",
-          "downloads": 29585,
+          "downloads": 29629,
           "stars": 22,
           "forks": 15,
           "topics": [
@@ -419,7 +419,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/ecr/aws",
           "published": true,
           "version": "1.3.3",
-          "downloads": 28924,
+          "downloads": 29062,
           "stars": 26,
           "forks": 18,
           "topics": [
@@ -446,7 +446,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/eks/aws",
           "published": true,
           "version": "1.4.8",
-          "downloads": 25518,
+          "downloads": 25584,
           "stars": 17,
           "forks": 12,
           "topics": [
@@ -475,7 +475,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/cloudwatch-event-rule/aws",
           "published": true,
           "version": "1.0.3",
-          "downloads": 24502,
+          "downloads": 24582,
           "stars": 8,
           "forks": 11,
           "topics": [],
@@ -490,7 +490,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/route53/aws",
           "published": true,
           "version": "1.0.4",
-          "downloads": 23199,
+          "downloads": 23237,
           "stars": 16,
           "forks": 22,
           "topics": [
@@ -514,7 +514,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/sqs/aws",
           "published": true,
           "version": "1.3.1",
-          "downloads": 21598,
+          "downloads": 21693,
           "stars": 7,
           "forks": 11,
           "topics": [
@@ -528,6 +528,21 @@
           "submodules": []
         },
         {
+          "repo": "terraform-aws-dynamodb",
+          "name": "dynamodb",
+          "url": "https://github.com/clouddrove/terraform-aws-dynamodb",
+          "description": "This terraform module is used for create dynamodb resources in AWS.",
+          "registry": "clouddrove/dynamodb/aws",
+          "registry_url": "https://registry.terraform.io/modules/clouddrove/dynamodb/aws",
+          "published": true,
+          "version": "1.1.0",
+          "downloads": 21347,
+          "stars": 5,
+          "forks": 4,
+          "topics": [],
+          "submodules": []
+        },
+        {
           "repo": "terraform-aws-elasticsearch",
           "name": "elasticsearch",
           "url": "https://github.com/clouddrove/terraform-aws-elasticsearch",
@@ -536,7 +551,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/elasticsearch/aws",
           "published": true,
           "version": "1.0.2",
-          "downloads": 21190,
+          "downloads": 21196,
           "stars": 13,
           "forks": 11,
           "topics": [
@@ -551,21 +566,6 @@
           "submodules": []
         },
         {
-          "repo": "terraform-aws-dynamodb",
-          "name": "dynamodb",
-          "url": "https://github.com/clouddrove/terraform-aws-dynamodb",
-          "description": "This terraform module is used for create dynamodb resources in AWS.",
-          "registry": "clouddrove/dynamodb/aws",
-          "registry_url": "https://registry.terraform.io/modules/clouddrove/dynamodb/aws",
-          "published": true,
-          "version": "1.1.0",
-          "downloads": 21166,
-          "stars": 5,
-          "forks": 4,
-          "topics": [],
-          "submodules": []
-        },
-        {
           "repo": "terraform-aws-keypair",
           "name": "keypair",
           "url": "https://github.com/clouddrove/terraform-aws-keypair",
@@ -574,7 +574,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/keypair/aws",
           "published": true,
           "version": "1.3.4",
-          "downloads": 21039,
+          "downloads": 21046,
           "stars": 12,
           "forks": 9,
           "topics": [
@@ -598,7 +598,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/cognito/aws",
           "published": true,
           "version": "1.0.2",
-          "downloads": 20837,
+          "downloads": 20863,
           "stars": 3,
           "forks": 4,
           "topics": [],
@@ -613,7 +613,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/secrets-manager/aws",
           "published": true,
           "version": "2.0.3",
-          "downloads": 20736,
+          "downloads": 20762,
           "stars": 1,
           "forks": 3,
           "topics": [],
@@ -628,7 +628,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/waf/aws",
           "published": true,
           "version": "2.1.3",
-          "downloads": 20140,
+          "downloads": 20198,
           "stars": 5,
           "forks": 6,
           "topics": [
@@ -648,7 +648,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/sftp/aws",
           "published": true,
           "version": "1.3.4",
-          "downloads": 19343,
+          "downloads": 19369,
           "stars": 36,
           "forks": 25,
           "topics": [
@@ -673,7 +673,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/alb/aws",
           "published": true,
           "version": "2.0.1",
-          "downloads": 18685,
+          "downloads": 18689,
           "stars": 17,
           "forks": 17,
           "topics": [
@@ -695,7 +695,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/cross-account-role/aws",
           "published": true,
           "version": "0.15.1",
-          "downloads": 18383,
+          "downloads": 18388,
           "stars": 13,
           "forks": 13,
           "topics": [
@@ -721,7 +721,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/client-vpn/aws",
           "published": true,
           "version": "1.0.10",
-          "downloads": 18352,
+          "downloads": 18361,
           "stars": 9,
           "forks": 9,
           "topics": [],
@@ -736,7 +736,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/cloudtrail/aws",
           "published": true,
           "version": "1.4.4",
-          "downloads": 17692,
+          "downloads": 17706,
           "stars": 11,
           "forks": 13,
           "topics": [
@@ -757,7 +757,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/aurora/aws",
           "published": true,
           "version": "2.0.0",
-          "downloads": 14284,
+          "downloads": 14289,
           "stars": 25,
           "forks": 20,
           "topics": [
@@ -781,7 +781,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/vpc-peering/aws",
           "published": true,
           "version": "1.3.1",
-          "downloads": 13459,
+          "downloads": 13462,
           "stars": 17,
           "forks": 13,
           "topics": [
@@ -802,7 +802,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/iam-user/aws",
           "published": true,
           "version": "1.3.3",
-          "downloads": 13363,
+          "downloads": 13371,
           "stars": 8,
           "forks": 12,
           "topics": [
@@ -825,7 +825,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/cloudfront/aws",
           "published": true,
           "version": "1.2.1",
-          "downloads": 13147,
+          "downloads": 13200,
           "stars": 1,
           "forks": 3,
           "topics": [
@@ -851,7 +851,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/security-hub/aws",
           "published": true,
           "version": "1.0.3",
-          "downloads": 12001,
+          "downloads": 12034,
           "stars": 2,
           "forks": 6,
           "topics": [
@@ -872,7 +872,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/ec2-autoscaling/aws",
           "published": true,
           "version": "1.5.0",
-          "downloads": 11828,
+          "downloads": 11885,
           "stars": 4,
           "forks": 6,
           "topics": [],
@@ -887,7 +887,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/eks-addons/aws",
           "published": true,
           "version": "0.4.0",
-          "downloads": 11118,
+          "downloads": 11123,
           "stars": 23,
           "forks": 13,
           "topics": [
@@ -914,7 +914,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/efs/aws",
           "published": true,
           "version": "2.0.1",
-          "downloads": 10929,
+          "downloads": 10944,
           "stars": 10,
           "forks": 7,
           "topics": [
@@ -940,7 +940,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/cloudwatch-dashboard/aws",
           "published": true,
           "version": "1.0.1",
-          "downloads": 10533,
+          "downloads": 10589,
           "stars": 1,
           "forks": 3,
           "topics": [
@@ -959,7 +959,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/transit-gateway/aws",
           "published": true,
           "version": "2.0.1",
-          "downloads": 9816,
+          "downloads": 9824,
           "stars": 4,
           "forks": 2,
           "topics": [
@@ -987,7 +987,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/multi-account-peering/aws",
           "published": true,
           "version": "1.1.1",
-          "downloads": 9480,
+          "downloads": 9484,
           "stars": 10,
           "forks": 8,
           "topics": [
@@ -1011,7 +1011,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/eventbridge/aws",
           "published": true,
           "version": "1.0.2",
-          "downloads": 9116,
+          "downloads": 9144,
           "stars": 0,
           "forks": 3,
           "topics": [],
@@ -1026,7 +1026,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/vpn/aws",
           "published": true,
           "version": "2.0.1",
-          "downloads": 8546,
+          "downloads": 8549,
           "stars": 12,
           "forks": 6,
           "topics": [
@@ -1053,7 +1053,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/lightsail/aws",
           "published": true,
           "version": "1.3.2",
-          "downloads": 8291,
+          "downloads": 8296,
           "stars": 22,
           "forks": 13,
           "topics": [],
@@ -1068,7 +1068,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/mysql/aws",
           "published": true,
           "version": "1.3.4",
-          "downloads": 7648,
+          "downloads": 7653,
           "stars": 0,
           "forks": 9,
           "topics": [],
@@ -1083,7 +1083,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/lambda-site-monitor/aws",
           "published": true,
           "version": "1.0.2",
-          "downloads": 7578,
+          "downloads": 7583,
           "stars": 4,
           "forks": 5,
           "topics": [],
@@ -1098,7 +1098,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/active-directory/aws",
           "published": true,
           "version": "1.0.4",
-          "downloads": 7294,
+          "downloads": 7299,
           "stars": 3,
           "forks": 6,
           "topics": [],
@@ -1113,7 +1113,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/macie/aws",
           "published": true,
           "version": "1.0.2",
-          "downloads": 7093,
+          "downloads": 7098,
           "stars": 1,
           "forks": 5,
           "topics": [
@@ -1135,7 +1135,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/pritunl/aws",
           "published": true,
           "version": "1.3.1",
-          "downloads": 6335,
+          "downloads": 6341,
           "stars": 0,
           "forks": 3,
           "topics": [
@@ -1154,7 +1154,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/mfa/aws",
           "published": true,
           "version": "1.0.2",
-          "downloads": 6279,
+          "downloads": 6284,
           "stars": 0,
           "forks": 6,
           "topics": [],
@@ -1169,7 +1169,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/secure-baseline/aws",
           "published": true,
           "version": "1.3.1",
-          "downloads": 6040,
+          "downloads": 6044,
           "stars": 14,
           "forks": 6,
           "topics": [
@@ -1247,7 +1247,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/backup/aws",
           "published": true,
           "version": "1.3.2",
-          "downloads": 5462,
+          "downloads": 5465,
           "stars": 0,
           "forks": 2,
           "topics": [
@@ -1267,7 +1267,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/cloudtrail-slack-notification/aws",
           "published": true,
           "version": "1.0.2",
-          "downloads": 5112,
+          "downloads": 5120,
           "stars": 8,
           "forks": 6,
           "topics": [
@@ -1291,9 +1291,24 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/documentdb/aws",
           "published": true,
           "version": "1.0.2",
-          "downloads": 4793,
+          "downloads": 4798,
           "stars": 0,
           "forks": 2,
+          "topics": [],
+          "submodules": []
+        },
+        {
+          "repo": "terraform-aws-bastion",
+          "name": "bastion",
+          "url": "https://github.com/clouddrove/terraform-aws-bastion",
+          "description": "Terraform module for an SSM-only AWS bastion: no SSH key, no public IP, no inbound rules. Composed from published CloudDrove modules.",
+          "registry": "clouddrove/bastion/aws",
+          "registry_url": "https://registry.terraform.io/modules/clouddrove/bastion/aws",
+          "published": true,
+          "version": "1.0.1",
+          "downloads": 4656,
+          "stars": 2,
+          "forks": 1,
           "topics": [],
           "submodules": []
         },
@@ -1306,7 +1321,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/iam/aws",
           "published": true,
           "version": "4.11.0",
-          "downloads": 4627,
+          "downloads": 4645,
           "stars": 0,
           "forks": 1,
           "topics": [],
@@ -1374,21 +1389,6 @@
           ]
         },
         {
-          "repo": "terraform-aws-bastion",
-          "name": "bastion",
-          "url": "https://github.com/clouddrove/terraform-aws-bastion",
-          "description": "Terraform module for an SSM-only AWS bastion: no SSH key, no public IP, no inbound rules. Composed from published CloudDrove modules.",
-          "registry": "clouddrove/bastion/aws",
-          "registry_url": "https://registry.terraform.io/modules/clouddrove/bastion/aws",
-          "published": true,
-          "version": "1.0.1",
-          "downloads": 4602,
-          "stars": 2,
-          "forks": 1,
-          "topics": [],
-          "submodules": []
-        },
-        {
           "repo": "terraform-aws-cost-billing-alarm",
           "name": "cost-billing-alarm",
           "url": "https://github.com/clouddrove/terraform-aws-cost-billing-alarm",
@@ -1397,7 +1397,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/cost-billing-alarm/aws",
           "published": true,
           "version": "1.0.3",
-          "downloads": 4540,
+          "downloads": 4545,
           "stars": 0,
           "forks": 2,
           "topics": [
@@ -1418,7 +1418,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/cloudwatch-synthetics/aws",
           "published": true,
           "version": "1.3.2",
-          "downloads": 3834,
+          "downloads": 3839,
           "stars": 1,
           "forks": 6,
           "topics": [],
@@ -1433,7 +1433,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/athena/aws",
           "published": true,
           "version": "1.0.1",
-          "downloads": 3615,
+          "downloads": 3619,
           "stars": 0,
           "forks": 2,
           "topics": [],
@@ -1448,7 +1448,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/workspace/aws",
           "published": true,
           "version": "1.0.2",
-          "downloads": 3610,
+          "downloads": 3616,
           "stars": 0,
           "forks": 7,
           "topics": [],
@@ -1463,7 +1463,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/amplify/aws",
           "published": true,
           "version": "1.4.2",
-          "downloads": 3531,
+          "downloads": 3534,
           "stars": 0,
           "forks": 3,
           "topics": [
@@ -1482,7 +1482,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/lifecycle-manager/aws",
           "published": true,
           "version": "1.0.2",
-          "downloads": 3054,
+          "downloads": 3057,
           "stars": 6,
           "forks": 5,
           "topics": [
@@ -1502,7 +1502,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/ecs/aws",
           "published": true,
           "version": "1.0.2",
-          "downloads": 3015,
+          "downloads": 3018,
           "stars": 3,
           "forks": 5,
           "topics": [],
@@ -1538,7 +1538,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/msk/aws",
           "published": true,
           "version": "1.3.0",
-          "downloads": 2921,
+          "downloads": 2926,
           "stars": 2,
           "forks": 3,
           "topics": [
@@ -1558,7 +1558,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/control-tower/aws",
           "published": true,
           "version": "0.0.5",
-          "downloads": 2549,
+          "downloads": 2552,
           "stars": 1,
           "forks": 2,
           "topics": [
@@ -1577,7 +1577,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/health-notifier/aws",
           "published": true,
           "version": "0.1.0",
-          "downloads": 2339,
+          "downloads": 2352,
           "stars": 0,
           "forks": 4,
           "topics": [],
@@ -1592,7 +1592,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/eks-lb-controller/aws",
           "published": true,
           "version": "0.5.1",
-          "downloads": 1565,
+          "downloads": 1568,
           "stars": 0,
           "forks": 1,
           "topics": [],
@@ -1607,7 +1607,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/cloudtrail-baseline/aws",
           "published": true,
           "version": "1.0.2",
-          "downloads": 1209,
+          "downloads": 1214,
           "stars": 0,
           "forks": 3,
           "topics": [
@@ -1632,7 +1632,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/karpenter/aws",
           "published": true,
           "version": "1.0.2",
-          "downloads": 385,
+          "downloads": 390,
           "stars": 1,
           "forks": 2,
           "topics": [
@@ -1653,7 +1653,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/mq/aws",
           "published": true,
           "version": "0.0.3",
-          "downloads": 116,
+          "downloads": 119,
           "stars": 1,
           "forks": 2,
           "topics": [],
@@ -1668,7 +1668,7 @@
           "registry_url": "https://registry.terraform.io/modules/clouddrove/global-accelerator/aws",
           "published": true,
           "version": "1.4.1",
-          "downloads": 84,
+          "downloads": 88,
           "stars": 0,
           "forks": 3,
           "topics": [],
@@ -1802,7 +1802,7 @@
       "repo_prefix": "terraform-azurerm-",
       "module_count": 49,
       "submodule_count": 3,
-      "downloads": 148096,
+      "downloads": 148903,
       "modules": [
         {
           "repo": "terraform-azurerm-tags",
@@ -1813,7 +1813,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-az-modules/tags/azurerm",
           "published": true,
           "version": "1.0.2",
-          "downloads": 34053,
+          "downloads": 34284,
           "stars": 1,
           "forks": 1,
           "topics": [
@@ -1834,7 +1834,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-az-modules/resource-group/azurerm",
           "published": true,
           "version": "1.0.4",
-          "downloads": 21116,
+          "downloads": 21235,
           "stars": 0,
           "forks": 4,
           "topics": [
@@ -1863,7 +1863,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-az-modules/vnet/azurerm",
           "published": true,
           "version": "1.0.4",
-          "downloads": 17310,
+          "downloads": 17408,
           "stars": 0,
           "forks": 2,
           "topics": [
@@ -1888,7 +1888,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-az-modules/subnet/azurerm",
           "published": true,
           "version": "1.0.4",
-          "downloads": 15518,
+          "downloads": 15604,
           "stars": 1,
           "forks": 3,
           "topics": [
@@ -1922,7 +1922,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-az-modules/log-analytics/azurerm",
           "published": true,
           "version": "2.1.1",
-          "downloads": 12178,
+          "downloads": 12235,
           "stars": 0,
           "forks": 3,
           "topics": [
@@ -1945,7 +1945,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-az-modules/key-vault/azurerm",
           "published": true,
           "version": "3.2.1",
-          "downloads": 9503,
+          "downloads": 9542,
           "stars": 1,
           "forks": 1,
           "topics": [
@@ -1969,7 +1969,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-az-modules/private-dns/azurerm",
           "published": true,
           "version": "1.0.8",
-          "downloads": 9389,
+          "downloads": 9428,
           "stars": 0,
           "forks": 1,
           "topics": [
@@ -1992,7 +1992,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-az-modules/nsg/azurerm",
           "published": true,
           "version": "1.0.7",
-          "downloads": 4450,
+          "downloads": 4470,
           "stars": 0,
           "forks": 1,
           "topics": [
@@ -2017,7 +2017,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-az-modules/storage/azurerm",
           "published": true,
           "version": "4.0.0",
-          "downloads": 3372,
+          "downloads": 3383,
           "stars": 1,
           "forks": 1,
           "topics": [
@@ -2040,7 +2040,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-az-modules/aks/azurerm",
           "published": true,
           "version": "1.0.8",
-          "downloads": 2620,
+          "downloads": 2630,
           "stars": 2,
           "forks": 1,
           "topics": [
@@ -2067,7 +2067,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-az-modules/vnet-peering/azurerm",
           "published": true,
           "version": "2.1.0",
-          "downloads": 2298,
+          "downloads": 2310,
           "stars": 0,
           "forks": 1,
           "topics": [
@@ -2097,7 +2097,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-az-modules/flexible-postgresql/azurerm",
           "published": true,
           "version": "1.0.8",
-          "downloads": 1890,
+          "downloads": 1897,
           "stars": 0,
           "forks": 1,
           "topics": [
@@ -2121,7 +2121,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-az-modules/acr/azurerm",
           "published": true,
           "version": "4.0.1",
-          "downloads": 1835,
+          "downloads": 1841,
           "stars": 1,
           "forks": 2,
           "topics": [
@@ -2146,7 +2146,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-az-modules/virtual-machine/azurerm",
           "published": true,
           "version": "1.4.1",
-          "downloads": 1559,
+          "downloads": 1565,
           "stars": 0,
           "forks": 2,
           "topics": [
@@ -2170,7 +2170,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-az-modules/cognitive/azurerm",
           "published": true,
           "version": "5.0.0",
-          "downloads": 1511,
+          "downloads": 1517,
           "stars": 0,
           "forks": 1,
           "topics": [
@@ -2193,7 +2193,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-az-modules/application-insights/azurerm",
           "published": true,
           "version": "1.1.0",
-          "downloads": 1177,
+          "downloads": 1182,
           "stars": 0,
           "forks": 1,
           "topics": [
@@ -2217,7 +2217,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-az-modules/application-gateway/azurerm",
           "published": true,
           "version": "3.1.2",
-          "downloads": 925,
+          "downloads": 929,
           "stars": 0,
           "forks": 1,
           "topics": [
@@ -2242,7 +2242,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-az-modules/vpn/azurerm",
           "published": true,
           "version": "2.0.0",
-          "downloads": 879,
+          "downloads": 882,
           "stars": 0,
           "forks": 1,
           "topics": [
@@ -2265,7 +2265,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-az-modules/communication-service/azurerm",
           "published": true,
           "version": "2.0.1",
-          "downloads": 778,
+          "downloads": 783,
           "stars": 0,
           "forks": 1,
           "topics": [
@@ -2288,7 +2288,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-az-modules/redis-cache/azurerm",
           "published": true,
           "version": "2.1.0",
-          "downloads": 697,
+          "downloads": 700,
           "stars": 0,
           "forks": 1,
           "topics": [
@@ -2310,7 +2310,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-az-modules/dns/azurerm",
           "published": true,
           "version": "1.0.1",
-          "downloads": 634,
+          "downloads": 635,
           "stars": 0,
           "forks": 1,
           "topics": [],
@@ -2325,7 +2325,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-az-modules/waf/azurerm",
           "published": true,
           "version": "3.0.0",
-          "downloads": 441,
+          "downloads": 442,
           "stars": 0,
           "forks": 2,
           "topics": [
@@ -2349,7 +2349,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-az-modules/private-dns-resolver/azurerm",
           "published": true,
           "version": "1.0.4",
-          "downloads": 424,
+          "downloads": 425,
           "stars": 0,
           "forks": 1,
           "topics": [
@@ -2372,7 +2372,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-az-modules/load-balancer/azurerm",
           "published": true,
           "version": "4.2.0",
-          "downloads": 323,
+          "downloads": 324,
           "stars": 1,
           "forks": 1,
           "topics": [
@@ -2396,7 +2396,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-az-modules/sentinel/azurerm",
           "published": true,
           "version": "3.0.1",
-          "downloads": 267,
+          "downloads": 269,
           "stars": 0,
           "forks": 1,
           "topics": [
@@ -2418,7 +2418,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-az-modules/service-bus/azurerm",
           "published": true,
           "version": "2.0.0",
-          "downloads": 265,
+          "downloads": 267,
           "stars": 0,
           "forks": 1,
           "topics": [
@@ -2441,7 +2441,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-az-modules/mssql-db/azurerm",
           "published": true,
           "version": "2.1.0",
-          "downloads": 233,
+          "downloads": 235,
           "stars": 0,
           "forks": 1,
           "topics": [
@@ -2465,7 +2465,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-az-modules/data-factory/azurerm",
           "published": true,
           "version": "3.1.0",
-          "downloads": 224,
+          "downloads": 225,
           "stars": 0,
           "forks": 1,
           "topics": [
@@ -2479,6 +2479,21 @@
           "submodules": []
         },
         {
+          "repo": "terraform-azurerm-service-principle",
+          "name": "service-principle",
+          "url": "https://github.com/terraform-az-modules/terraform-azurerm-service-principle",
+          "description": "",
+          "registry": "terraform-az-modules/service-principle/azurerm",
+          "registry_url": "https://registry.terraform.io/modules/terraform-az-modules/service-principle/azurerm",
+          "published": true,
+          "version": "1.0.0",
+          "downloads": 215,
+          "stars": 0,
+          "forks": 1,
+          "topics": [],
+          "submodules": []
+        },
+        {
           "repo": "terraform-azurerm-managed-devops-pool",
           "name": "managed-devops-pool",
           "url": "https://github.com/terraform-az-modules/terraform-azurerm-managed-devops-pool",
@@ -2487,7 +2502,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-az-modules/managed-devops-pool/azurerm",
           "published": true,
           "version": "1.0.1",
-          "downloads": 213,
+          "downloads": 214,
           "stars": 0,
           "forks": 0,
           "topics": [
@@ -2503,21 +2518,6 @@
           "submodules": []
         },
         {
-          "repo": "terraform-azurerm-service-principle",
-          "name": "service-principle",
-          "url": "https://github.com/terraform-az-modules/terraform-azurerm-service-principle",
-          "description": "",
-          "registry": "terraform-az-modules/service-principle/azurerm",
-          "registry_url": "https://registry.terraform.io/modules/terraform-az-modules/service-principle/azurerm",
-          "published": true,
-          "version": "1.0.0",
-          "downloads": 213,
-          "stars": 0,
-          "forks": 1,
-          "topics": [],
-          "submodules": []
-        },
-        {
           "repo": "terraform-azurerm-app-service",
           "name": "app-service",
           "url": "https://github.com/terraform-az-modules/terraform-azurerm-app-service",
@@ -2526,7 +2526,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-az-modules/app-service/azurerm",
           "published": true,
           "version": "2.1.0",
-          "downloads": 209,
+          "downloads": 210,
           "stars": 0,
           "forks": 1,
           "topics": [
@@ -2549,7 +2549,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-az-modules/databricks/azurerm",
           "published": true,
           "version": "1.0.6",
-          "downloads": 184,
+          "downloads": 188,
           "stars": 0,
           "forks": 1,
           "topics": [
@@ -2572,7 +2572,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-az-modules/static-web-app/azurerm",
           "published": true,
           "version": "1.0.0",
-          "downloads": 182,
+          "downloads": 183,
           "stars": 0,
           "forks": 0,
           "topics": [
@@ -2596,7 +2596,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-az-modules/flexible-mysql/azurerm",
           "published": true,
           "version": "1.0.1",
-          "downloads": 180,
+          "downloads": 182,
           "stars": 0,
           "forks": 1,
           "topics": [
@@ -2617,7 +2617,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-az-modules/vmss-agent/azurerm",
           "published": true,
           "version": "1.1.0",
-          "downloads": 169,
+          "downloads": 171,
           "stars": 0,
           "forks": 1,
           "topics": [
@@ -2642,7 +2642,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-az-modules/sql-managed-instance/azurerm",
           "published": true,
           "version": "3.0.1",
-          "downloads": 162,
+          "downloads": 165,
           "stars": 0,
           "forks": 1,
           "topics": [
@@ -2667,7 +2667,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-az-modules/virtual-wan/azurerm",
           "published": true,
           "version": "1.0.1",
-          "downloads": 162,
+          "downloads": 163,
           "stars": 0,
           "forks": 0,
           "topics": [],
@@ -2682,7 +2682,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-az-modules/eventhub/azurerm",
           "published": true,
           "version": "3.1.0",
-          "downloads": 136,
+          "downloads": 138,
           "stars": 0,
           "forks": 1,
           "topics": [
@@ -2705,7 +2705,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-az-modules/firewall/azurerm",
           "published": true,
           "version": "1.0.2",
-          "downloads": 97,
+          "downloads": 98,
           "stars": 0,
           "forks": 1,
           "topics": [
@@ -2728,7 +2728,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-az-modules/functions-app/azurerm",
           "published": true,
           "version": "2.0.0",
-          "downloads": 82,
+          "downloads": 84,
           "stars": 0,
           "forks": 1,
           "topics": [
@@ -2749,7 +2749,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-az-modules/cosmos-db/azurerm",
           "published": true,
           "version": "2.0.1",
-          "downloads": 78,
+          "downloads": 80,
           "stars": 0,
           "forks": 1,
           "topics": [
@@ -2773,7 +2773,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-az-modules/logic-app/azurerm",
           "published": true,
           "version": "2.0.0",
-          "downloads": 71,
+          "downloads": 73,
           "stars": 0,
           "forks": 1,
           "topics": [],
@@ -2788,7 +2788,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-az-modules/bastion/azurerm",
           "published": true,
           "version": "1.1.3",
-          "downloads": 67,
+          "downloads": 69,
           "stars": 0,
           "forks": 0,
           "topics": [
@@ -2813,7 +2813,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-az-modules/azure-relay/azurerm",
           "published": true,
           "version": "1.0.0",
-          "downloads": 22,
+          "downloads": 23,
           "stars": 0,
           "forks": 0,
           "topics": [],
@@ -3002,7 +3002,7 @@
       "repo_prefix": "terraform-digitalocean-",
       "module_count": 17,
       "submodule_count": 0,
-      "downloads": 200500,
+      "downloads": 200602,
       "modules": [
         {
           "repo": "terraform-digitalocean-labels",
@@ -3013,7 +3013,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-do-modules/labels/digitalocean",
           "published": true,
           "version": "1.0.8",
-          "downloads": 123383,
+          "downloads": 123443,
           "stars": 10,
           "forks": 2,
           "topics": [
@@ -3038,7 +3038,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-do-modules/vpc/digitalocean",
           "published": true,
           "version": "1.0.8",
-          "downloads": 33031,
+          "downloads": 33038,
           "stars": 12,
           "forks": 1,
           "topics": [
@@ -3064,7 +3064,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-do-modules/spaces/digitalocean",
           "published": true,
           "version": "1.0.9",
-          "downloads": 13088,
+          "downloads": 13091,
           "stars": 10,
           "forks": 2,
           "topics": [
@@ -3089,7 +3089,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-do-modules/database/digitalocean",
           "published": true,
           "version": "1.0.9",
-          "downloads": 8317,
+          "downloads": 8329,
           "stars": 11,
           "forks": 2,
           "topics": [
@@ -3115,7 +3115,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-do-modules/droplet/digitalocean",
           "published": true,
           "version": "1.0.7",
-          "downloads": 4770,
+          "downloads": 4771,
           "stars": 9,
           "forks": 4,
           "topics": [
@@ -3136,7 +3136,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-do-modules/container-registry/digitalocean",
           "published": true,
           "version": "1.0.9",
-          "downloads": 3796,
+          "downloads": 3800,
           "stars": 7,
           "forks": 2,
           "topics": [
@@ -3161,7 +3161,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-do-modules/kubernetes/digitalocean",
           "published": true,
           "version": "1.1.11",
-          "downloads": 3621,
+          "downloads": 3622,
           "stars": 14,
           "forks": 4,
           "topics": [
@@ -3187,7 +3187,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-do-modules/domain/digitalocean",
           "published": true,
           "version": "1.0.7",
-          "downloads": 3584,
+          "downloads": 3587,
           "stars": 8,
           "forks": 0,
           "topics": [
@@ -3212,7 +3212,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-do-modules/firewall/digitalocean",
           "published": true,
           "version": "1.0.6",
-          "downloads": 1583,
+          "downloads": 1584,
           "stars": 9,
           "forks": 0,
           "topics": [
@@ -3237,7 +3237,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-do-modules/certificate/digitalocean",
           "published": true,
           "version": "1.0.5",
-          "downloads": 1346,
+          "downloads": 1347,
           "stars": 9,
           "forks": 0,
           "topics": [
@@ -3262,7 +3262,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-do-modules/ssh-key/digitalocean",
           "published": true,
           "version": "1.0.8",
-          "downloads": 966,
+          "downloads": 968,
           "stars": 8,
           "forks": 1,
           "topics": [
@@ -3287,7 +3287,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-do-modules/app/digitalocean",
           "published": true,
           "version": "1.0.10",
-          "downloads": 889,
+          "downloads": 890,
           "stars": 8,
           "forks": 3,
           "topics": [
@@ -3312,7 +3312,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-do-modules/cdn/digitalocean",
           "published": true,
           "version": "1.0.8",
-          "downloads": 793,
+          "downloads": 795,
           "stars": 7,
           "forks": 0,
           "topics": [
@@ -3338,7 +3338,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-do-modules/load-balancer/digitalocean",
           "published": true,
           "version": "1.0.9",
-          "downloads": 672,
+          "downloads": 674,
           "stars": 9,
           "forks": 0,
           "topics": [
@@ -3363,7 +3363,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-do-modules/monitoring/digitalocean",
           "published": true,
           "version": "1.0.6",
-          "downloads": 618,
+          "downloads": 619,
           "stars": 9,
           "forks": 0,
           "topics": [
@@ -3388,7 +3388,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-do-modules/nfs/digitalocean",
           "published": true,
           "version": "1.0.3",
-          "downloads": 43,
+          "downloads": 44,
           "stars": 0,
           "forks": 1,
           "topics": [],
@@ -3426,7 +3426,7 @@
       "repo_prefix": "terraform-hcloud-",
       "module_count": 8,
       "submodule_count": 21,
-      "downloads": 1049,
+      "downloads": 1057,
       "modules": [
         {
           "repo": "terraform-hcloud-compute",
@@ -3437,7 +3437,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-hc-modules/compute/hcloud",
           "published": true,
           "version": "0.6.0",
-          "downloads": 268,
+          "downloads": 269,
           "stars": 0,
           "forks": 1,
           "topics": [
@@ -3491,7 +3491,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-hc-modules/network/hcloud",
           "published": true,
           "version": "0.4.0",
-          "downloads": 236,
+          "downloads": 237,
           "stars": 0,
           "forks": 1,
           "topics": [
@@ -3536,7 +3536,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-hc-modules/labels/hcloud",
           "published": true,
           "version": "0.3.10",
-          "downloads": 133,
+          "downloads": 134,
           "stars": 0,
           "forks": 1,
           "topics": [
@@ -3558,7 +3558,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-hc-modules/dns/hcloud",
           "published": true,
           "version": "0.7.0",
-          "downloads": 96,
+          "downloads": 97,
           "stars": 0,
           "forks": 2,
           "topics": [
@@ -3595,7 +3595,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-hc-modules/storage-box/hcloud",
           "published": true,
           "version": "1.2.0",
-          "downloads": 95,
+          "downloads": 96,
           "stars": 0,
           "forks": 1,
           "topics": [
@@ -3632,7 +3632,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-hc-modules/certificate/hcloud",
           "published": true,
           "version": "0.4.2",
-          "downloads": 94,
+          "downloads": 95,
           "stars": 0,
           "forks": 1,
           "topics": [
@@ -3666,7 +3666,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-hc-modules/ip/hcloud",
           "published": true,
           "version": "0.5.0",
-          "downloads": 88,
+          "downloads": 89,
           "stars": 0,
           "forks": 1,
           "topics": [
@@ -3704,7 +3704,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-hc-modules/object-storage/hcloud",
           "published": true,
           "version": "0.1.0",
-          "downloads": 39,
+          "downloads": 40,
           "stars": 0,
           "forks": 0,
           "topics": [
@@ -3727,7 +3727,7 @@
       "repo_prefix": "terraform-cloudflare-",
       "module_count": 6,
       "submodule_count": 46,
-      "downloads": 4516,
+      "downloads": 4543,
       "modules": [
         {
           "repo": "terraform-cloudflare-zero-trust",
@@ -3738,7 +3738,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-cf-modules/zero-trust/cloudflare",
           "published": true,
           "version": "0.0.1",
-          "downloads": 1993,
+          "downloads": 2002,
           "stars": 0,
           "forks": 0,
           "topics": [
@@ -3800,7 +3800,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-cf-modules/zone/cloudflare",
           "published": true,
           "version": "0.0.2",
-          "downloads": 1964,
+          "downloads": 1978,
           "stars": 1,
           "forks": 0,
           "topics": [
@@ -3852,7 +3852,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-cf-modules/security/cloudflare",
           "published": true,
           "version": "0.0.1",
-          "downloads": 436,
+          "downloads": 437,
           "stars": 0,
           "forks": 0,
           "topics": [
@@ -3914,7 +3914,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-cf-modules/account/cloudflare",
           "published": true,
           "version": "0.0.1",
-          "downloads": 42,
+          "downloads": 43,
           "stars": 0,
           "forks": 0,
           "topics": [
@@ -3970,7 +3970,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-cf-modules/network/cloudflare",
           "published": true,
           "version": "0.0.1",
-          "downloads": 41,
+          "downloads": 42,
           "stars": 0,
           "forks": 0,
           "topics": [
@@ -4032,7 +4032,7 @@
           "registry_url": "https://registry.terraform.io/modules/terraform-cf-modules/workers/cloudflare",
           "published": true,
           "version": "0.0.1",
-          "downloads": 40,
+          "downloads": 41,
           "stars": 0,
           "forks": 0,
           "topics": [
@@ -4296,7 +4296,7 @@
     "modules": 163,
     "submodules": 99,
     "addressable_units": 262,
-    "registry_downloads": 4658725,
+    "registry_downloads": 4665315,
     "collections": 27
   }
 }
