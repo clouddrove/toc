@@ -2,7 +2,7 @@
 
 > Every addressable Terraform module and submodule CloudDrove maintains: 163 modules and 99 submodules, 262 total. Each line is a usable Terraform `source` value.
 
-Generated 2026-12-28T03:10:38Z.
+Generated 2026-12-29T03:12:47Z.
 
 ## Usage
 
@@ -126,7 +126,7 @@ Terraform module is used to setup SNS service to manage notifications on applica
 Terraform module to create an EC2 resource on AWS with Elastic IP Addresses and Elastic Block Store.
 
 - source: `clouddrove/ec2/aws`
-- version: `2.1.1`
+- version: `2.1.0`
 - repository: https://github.com/clouddrove/terraform-aws-ec2
 
 ### clouddrove/acm/aws
@@ -523,14 +523,6 @@ CloudWatch Synthetic Canaries are scripts that monitor your endpoints and APIs f
 - version: `1.3.2`
 - repository: https://github.com/clouddrove/terraform-aws-cloudwatch-synthetics
 
-### clouddrove/athena/aws
-
-This module provides an easy way to set up Athena queries, The module can set up Athena database and table from an input S3 bucket and create-table SQL script.
-
-- source: `clouddrove/athena/aws`
-- version: `1.0.1`
-- repository: https://github.com/clouddrove/terraform-aws-athena
-
 ### clouddrove/workspace/aws
 
 Terraform module to create workspace resources on AWS for manage betterly.
@@ -538,6 +530,14 @@ Terraform module to create workspace resources on AWS for manage betterly.
 - source: `clouddrove/workspace/aws`
 - version: `1.0.2`
 - repository: https://github.com/clouddrove/terraform-aws-workspace
+
+### clouddrove/athena/aws
+
+This module provides an easy way to set up Athena queries, The module can set up Athena database and table from an input S3 bucket and create-table SQL script.
+
+- source: `clouddrove/athena/aws`
+- version: `1.0.1`
+- repository: https://github.com/clouddrove/terraform-aws-athena
 
 ### clouddrove/amplify/aws
 
@@ -1165,14 +1165,6 @@ Terraform module to create container registry. The DigitalOcean Container Regist
 - version: `1.0.9`
 - repository: https://github.com/terraform-do-modules/terraform-digitalocean-container-registry
 
-### terraform-do-modules/kubernetes/digitalocean
-
-Terraform module for creating a Kubernetes cluster on Digital Ocean.  DigitalOcean Kubernetes (DOKS) is a managed Kubernetes service that lets you deploy Kubernetes clusters without the complexities of handling the control plane and containerized infrastructure.
-
-- source: `terraform-do-modules/kubernetes/digitalocean`
-- version: `1.1.11`
-- repository: https://github.com/terraform-do-modules/terraform-digitalocean-kubernetes
-
 ### terraform-do-modules/domain/digitalocean
 
 Terraform module to create domain(DNS) resource on Digital Ocean. DigitalOcean is not a domain name registrar, but you can manage your DNS records from the DigitalOcean Control Panel. This can make record management easier because DigitalOcean DNS integrates with Droplets and Load Balancers.
@@ -1180,6 +1172,14 @@ Terraform module to create domain(DNS) resource on Digital Ocean. DigitalOcean i
 - source: `terraform-do-modules/domain/digitalocean`
 - version: `1.0.7`
 - repository: https://github.com/terraform-do-modules/terraform-digitalocean-domain
+
+### terraform-do-modules/kubernetes/digitalocean
+
+Terraform module for creating a Kubernetes cluster on Digital Ocean.  DigitalOcean Kubernetes (DOKS) is a managed Kubernetes service that lets you deploy Kubernetes clusters without the complexities of handling the control plane and containerized infrastructure.
+
+- source: `terraform-do-modules/kubernetes/digitalocean`
+- version: `1.1.11`
+- repository: https://github.com/terraform-do-modules/terraform-digitalocean-kubernetes
 
 ### terraform-do-modules/firewall/digitalocean
 

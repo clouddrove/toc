@@ -4,7 +4,7 @@
 
 Modules are addressed as `<namespace>/<name>/<provider>`. Submodules use the double slash form `<namespace>/<name>/<provider>//modules/<submodule>`.
 
-Generated 2026-12-28T03:10:38Z.
+Generated 2026-12-29T03:12:47Z.
 
 ## Catalog
 
@@ -75,8 +75,8 @@ Generated 2026-12-28T03:10:38Z.
 - [clouddrove/iam/aws](https://registry.terraform.io/modules/clouddrove/iam/aws): Terraform module which creates IAM resources on AWS (12 submodules)
 - [clouddrove/cost-billing-alarm/aws](https://registry.terraform.io/modules/clouddrove/cost-billing-alarm/aws): A Terraform module to create aws cost billing alarm resource on AWS with sns topic.
 - [clouddrove/cloudwatch-synthetics/aws](https://registry.terraform.io/modules/clouddrove/cloudwatch-synthetics/aws): CloudWatch Synthetic Canaries are scripts that monitor your endpoints and APIs from the outside-in. Canaries help you check the availability and latency of your web services
-- [clouddrove/athena/aws](https://registry.terraform.io/modules/clouddrove/athena/aws): This module provides an easy way to set up Athena queries, The module can set up Athena database and table from an input S3 bucket and create-table SQL script.
 - [clouddrove/workspace/aws](https://registry.terraform.io/modules/clouddrove/workspace/aws): Terraform module to create workspace resources on AWS for manage betterly.
+- [clouddrove/athena/aws](https://registry.terraform.io/modules/clouddrove/athena/aws): This module provides an easy way to set up Athena queries, The module can set up Athena database and table from an input S3 bucket and create-table SQL script.
 - [clouddrove/amplify/aws](https://registry.terraform.io/modules/clouddrove/amplify/aws): Terraform module to provision AWS Amplify apps, backend environments, branches, domain associations, and webhooks.
 - [clouddrove/lifecycle-manager/aws](https://registry.terraform.io/modules/clouddrove/lifecycle-manager/aws): This terraform module is used to Provide a Data Lifecycle Manager (DLM) lifecycle policy for managing snapshots.
 - [clouddrove/ecs/aws](https://registry.terraform.io/modules/clouddrove/ecs/aws): Terraform module to create ECS on AWS. (4 submodules)
@@ -162,8 +162,8 @@ Generated 2026-12-28T03:10:38Z.
 - [terraform-do-modules/database/digitalocean](https://registry.terraform.io/modules/terraform-do-modules/database/digitalocean): Terraform module to create DATABASE resources. DigitalOcean's Managed Databases are a fully managed, high performance database cluster service. Using managed databases is a powerful alternative to installing, configuring, maintaining, and securing databases by hand.
 - [terraform-do-modules/droplet/digitalocean](https://registry.terraform.io/modules/terraform-do-modules/droplet/digitalocean): Provides a DigitalOcean Droplet resource. This can be used to create, modify, and delete Droplets.
 - [terraform-do-modules/container-registry/digitalocean](https://registry.terraform.io/modules/terraform-do-modules/container-registry/digitalocean): Terraform module to create container registry. The DigitalOcean Container Registry (DOCR) is a private Docker image registry with additional tooling support that enables integration with your Docker environment and DigitalOcean Kubernetes clusters.
-- [terraform-do-modules/kubernetes/digitalocean](https://registry.terraform.io/modules/terraform-do-modules/kubernetes/digitalocean): Terraform module for creating a Kubernetes cluster on Digital Ocean.  DigitalOcean Kubernetes (DOKS) is a managed Kubernetes service that lets you deploy Kubernetes clusters without the complexities of handling the control plane and containerized infrastructure.
 - [terraform-do-modules/domain/digitalocean](https://registry.terraform.io/modules/terraform-do-modules/domain/digitalocean): Terraform module to create domain(DNS) resource on Digital Ocean. DigitalOcean is not a domain name registrar, but you can manage your DNS records from the DigitalOcean Control Panel. This can make record management easier because DigitalOcean DNS integrates with Droplets and Load Balancers.
+- [terraform-do-modules/kubernetes/digitalocean](https://registry.terraform.io/modules/terraform-do-modules/kubernetes/digitalocean): Terraform module for creating a Kubernetes cluster on Digital Ocean.  DigitalOcean Kubernetes (DOKS) is a managed Kubernetes service that lets you deploy Kubernetes clusters without the complexities of handling the control plane and containerized infrastructure.
 - [terraform-do-modules/firewall/digitalocean](https://registry.terraform.io/modules/terraform-do-modules/firewall/digitalocean): Provides a DigitalOcean Cloud Firewall resource. DigitalOcean Cloud Firewalls are a network-based, stateful firewall service for Droplets provided at no additional cost. Cloud firewalls block all traffic that isn’t expressly permitted by a rule.
 - [terraform-do-modules/certificate/digitalocean](https://registry.terraform.io/modules/terraform-do-modules/certificate/digitalocean): Provides a DigitalOcean Certificate resource that allows you to manage certificates.
 - [terraform-do-modules/ssh-key/digitalocean](https://registry.terraform.io/modules/terraform-do-modules/ssh-key/digitalocean): Terraform module to create  ssh-key. Provides a DigitalOcean SSH key resource to allow you to manage SSH keys for Droplet access.
