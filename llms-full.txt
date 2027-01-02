@@ -2,7 +2,7 @@
 
 > Every addressable Terraform module and submodule CloudDrove maintains: 164 modules and 99 submodules, 263 total. Each line is a usable Terraform `source` value.
 
-Generated 2027-01-01T03:10:15Z.
+Generated 2027-01-02T03:08:41Z.
 
 ## Usage
 
@@ -81,14 +81,6 @@ This terraform module creates set of Security Group and Security Group Rules res
 - version: `2.0.3`
 - repository: https://github.com/clouddrove/terraform-aws-security-group
 
-### clouddrove/s3/aws
-
-Terraform module to create default S3 bucket with logging and encryption type specific features.
-
-- source: `clouddrove/s3/aws`
-- version: `2.0.2`
-- repository: https://github.com/clouddrove/terraform-aws-s3
-
 ### clouddrove/elasticache/aws
 
 Terraform module to create Elasticache Cluster and replica for Redis and Memcache.
@@ -96,6 +88,14 @@ Terraform module to create Elasticache Cluster and replica for Redis and Memcach
 - source: `clouddrove/elasticache/aws`
 - version: `2.1.4`
 - repository: https://github.com/clouddrove/terraform-aws-elasticache
+
+### clouddrove/s3/aws
+
+Terraform module to create default S3 bucket with logging and encryption type specific features.
+
+- source: `clouddrove/s3/aws`
+- version: `2.0.2`
+- repository: https://github.com/clouddrove/terraform-aws-s3
 
 ### clouddrove/ses/aws
 
@@ -169,14 +169,6 @@ Terraform module to create cloudwatch event rule on AWS.
 - version: `1.0.3`
 - repository: https://github.com/clouddrove/terraform-aws-cloudwatch-event-rule
 
-### clouddrove/dynamodb/aws
-
-This terraform module is used for create dynamodb resources in AWS.
-
-- source: `clouddrove/dynamodb/aws`
-- version: `1.1.0`
-- repository: https://github.com/clouddrove/terraform-aws-dynamodb
-
 ### clouddrove/route53/aws
 
 Terraform module to create Route53 resource on AWS for zone and record set.
@@ -184,6 +176,14 @@ Terraform module to create Route53 resource on AWS for zone and record set.
 - source: `clouddrove/route53/aws`
 - version: `1.0.4`
 - repository: https://github.com/clouddrove/terraform-aws-route53
+
+### clouddrove/dynamodb/aws
+
+This terraform module is used for create dynamodb resources in AWS.
+
+- source: `clouddrove/dynamodb/aws`
+- version: `1.1.0`
+- repository: https://github.com/clouddrove/terraform-aws-dynamodb
 
 ### clouddrove/sqs/aws
 
@@ -209,14 +209,6 @@ Terraform module for generating or importing an SSH public key file into AWS.
 - version: `1.3.4`
 - repository: https://github.com/clouddrove/terraform-aws-keypair
 
-### clouddrove/waf/aws
-
-This Terraform module is used to create waf on AWS. WAF (Web Application Firewall) is a cloud-based firewall service. It helps protect web applications from common web exploits and provides customizable security rules to filter and monitor incoming web traffic.
-
-- source: `clouddrove/waf/aws`
-- version: `2.1.3`
-- repository: https://github.com/clouddrove/terraform-aws-waf
-
 ### clouddrove/cognito/aws
 
 Terraform module to create an Cognito resource on AWS.
@@ -232,6 +224,14 @@ Terraform module to create Secret Manager resource on AWS for manage our secret 
 - source: `clouddrove/secrets-manager/aws`
 - version: `2.0.3`
 - repository: https://github.com/clouddrove/terraform-aws-secrets-manager
+
+### clouddrove/waf/aws
+
+This Terraform module is used to create waf on AWS. WAF (Web Application Firewall) is a cloud-based firewall service. It helps protect web applications from common web exploits and provides customizable security rules to filter and monitor incoming web traffic.
+
+- source: `clouddrove/waf/aws`
+- version: `2.1.3`
+- repository: https://github.com/clouddrove/terraform-aws-waf
 
 ### clouddrove/sftp/aws
 
@@ -249,14 +249,6 @@ This terraform module is used to create ALB on AWS.
 - version: `2.0.1`
 - repository: https://github.com/clouddrove/terraform-aws-alb
 
-### clouddrove/cross-account-role/aws
-
-This terraform module is used to create an IAM Role to access another AWS account inventory.
-
-- source: `clouddrove/cross-account-role/aws`
-- version: `0.15.1`
-- repository: https://github.com/clouddrove/terraform-aws-cross-account-role
-
 ### clouddrove/client-vpn/aws
 
 This terraform module is used for create AWS Client VPN service to manage internal AWS resources.
@@ -264,6 +256,14 @@ This terraform module is used for create AWS Client VPN service to manage intern
 - source: `clouddrove/client-vpn/aws`
 - version: `1.0.10`
 - repository: https://github.com/clouddrove/terraform-aws-client-vpn
+
+### clouddrove/cross-account-role/aws
+
+This terraform module is used to create an IAM Role to access another AWS account inventory.
+
+- source: `clouddrove/cross-account-role/aws`
+- version: `0.15.1`
+- repository: https://github.com/clouddrove/terraform-aws-cross-account-role
 
 ### clouddrove/cloudtrail/aws
 
@@ -289,14 +289,6 @@ Terraform module provisions CloudFront CDN resource on AWS.
 - version: `1.2.1`
 - repository: https://github.com/clouddrove/terraform-aws-cloudfront
 
-### clouddrove/iam-user/aws
-
-Terraform module to create Iam user resource on AWS.
-
-- source: `clouddrove/iam-user/aws`
-- version: `1.3.3`
-- repository: https://github.com/clouddrove/terraform-aws-iam-user
-
 ### clouddrove/vpc-peering/aws
 
 Terraform module to connect two VPC's on AWS.
@@ -304,6 +296,14 @@ Terraform module to connect two VPC's on AWS.
 - source: `clouddrove/vpc-peering/aws`
 - version: `1.3.1`
 - repository: https://github.com/clouddrove/terraform-aws-vpc-peering
+
+### clouddrove/iam-user/aws
+
+Terraform module to create Iam user resource on AWS.
+
+- source: `clouddrove/iam-user/aws`
+- version: `1.3.3`
+- repository: https://github.com/clouddrove/terraform-aws-iam-user
 
 ### clouddrove/security-hub/aws
 
@@ -454,14 +454,6 @@ Terraform module to create an Secure Basline, inclued module is alarm baseline, 
   - `clouddrove/secure-baseline/aws//modules/security_hub`
   - `clouddrove/secure-baseline/aws//modules/shield`
 
-### clouddrove/bastion/aws
-
-Terraform module for an SSM-only AWS bastion: no SSH key, no public IP, no inbound rules. Composed from published CloudDrove modules.
-
-- source: `clouddrove/bastion/aws`
-- version: `1.0.1`
-- repository: https://github.com/clouddrove/terraform-aws-bastion
-
 ### clouddrove/backup/aws
 
 This Terraform module is used to create backup resource on AWS.
@@ -469,6 +461,14 @@ This Terraform module is used to create backup resource on AWS.
 - source: `clouddrove/backup/aws`
 - version: `1.3.2`
 - repository: https://github.com/clouddrove/terraform-aws-backup
+
+### clouddrove/bastion/aws
+
+Terraform module for an SSM-only AWS bastion: no SSH key, no public IP, no inbound rules. Composed from published CloudDrove modules.
+
+- source: `clouddrove/bastion/aws`
+- version: `1.0.1`
+- repository: https://github.com/clouddrove/terraform-aws-bastion
 
 ### clouddrove/iam/aws
 
@@ -523,14 +523,6 @@ CloudWatch Synthetic Canaries are scripts that monitor your endpoints and APIs f
 - version: `1.3.2`
 - repository: https://github.com/clouddrove/terraform-aws-cloudwatch-synthetics
 
-### clouddrove/workspace/aws
-
-Terraform module to create workspace resources on AWS for manage betterly.
-
-- source: `clouddrove/workspace/aws`
-- version: `1.0.2`
-- repository: https://github.com/clouddrove/terraform-aws-workspace
-
 ### clouddrove/athena/aws
 
 This module provides an easy way to set up Athena queries, The module can set up Athena database and table from an input S3 bucket and create-table SQL script.
@@ -538,6 +530,14 @@ This module provides an easy way to set up Athena queries, The module can set up
 - source: `clouddrove/athena/aws`
 - version: `1.0.1`
 - repository: https://github.com/clouddrove/terraform-aws-athena
+
+### clouddrove/workspace/aws
+
+Terraform module to create workspace resources on AWS for manage betterly.
+
+- source: `clouddrove/workspace/aws`
+- version: `1.0.2`
+- repository: https://github.com/clouddrove/terraform-aws-workspace
 
 ### clouddrove/amplify/aws
 
@@ -833,14 +833,6 @@ This terraform module is designed to create Azure VPN resources. Azure VPN Gatew
 - version: `2.0.0`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-vpn
 
-### terraform-az-modules/communication-service/azurerm
-
-About Terraform module to create data factory resource on AZURE. Azure Data Factory is a cloud-based data integration service provided by Microsoft Azure.
-
-- source: `terraform-az-modules/communication-service/azurerm`
-- version: `2.0.1`
-- repository: https://github.com/terraform-az-modules/terraform-azurerm-communication-service
-
 ### terraform-az-modules/application-gateway/azurerm
 
 This Terraform module creates Azure Application Gateway resources. Application Gateway is a layer 7 load balancer that manages traffic to web applications, offering features like SSL termination, Web Application Firewall (WAF) integration, and URL-based routing for enhanced security and performance.
@@ -848,6 +840,14 @@ This Terraform module creates Azure Application Gateway resources. Application G
 - source: `terraform-az-modules/application-gateway/azurerm`
 - version: `3.1.2`
 - repository: https://github.com/terraform-az-modules/terraform-azurerm-application-gateway
+
+### terraform-az-modules/communication-service/azurerm
+
+About Terraform module to create data factory resource on AZURE. Azure Data Factory is a cloud-based data integration service provided by Microsoft Azure.
+
+- source: `terraform-az-modules/communication-service/azurerm`
+- version: `2.0.1`
+- repository: https://github.com/terraform-az-modules/terraform-azurerm-communication-service
 
 ### terraform-az-modules/redis-cache/azurerm
 
